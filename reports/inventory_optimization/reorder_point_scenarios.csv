@@ -1,0 +1,28 @@
+product_card_id,product_name,lead_time_weeks,average_weekly_demand,safety_stock,reorder_point
+191,Nike Men's Free 5.0+ Running Shoe,1,254.28,50.18,304.46
+191,Nike Men's Free 5.0+ Running Shoe,2,254.28,70.96,579.52
+191,Nike Men's Free 5.0+ Running Shoe,4,254.28,100.36,1117.47
+365,Perfect Fitness Perfect Rip Deck,1,510.96,73.99,584.95
+365,Perfect Fitness Perfect Rip Deck,2,510.96,104.64,1126.56
+365,Perfect Fitness Perfect Rip Deck,4,510.96,147.98,2191.82
+403,Nike Men's CJ Elite 2 TD Football Cleat,1,154.26,26.53,180.8
+403,Nike Men's CJ Elite 2 TD Football Cleat,2,154.26,37.52,346.05
+403,Nike Men's CJ Elite 2 TD Football Cleat,4,154.26,53.06,670.12
+502,Nike Men's Dri-FIT Victory Golf Polo,1,436.65,74.16,510.81
+502,Nike Men's Dri-FIT Victory Golf Polo,2,436.65,104.87,978.18
+502,Nike Men's Dri-FIT Victory Golf Polo,4,436.65,148.31,1894.92
+627,Under Armour Girls' Toddler Spine Surge Runni,1,220.21,46.23,266.43
+627,Under Armour Girls' Toddler Spine Surge Runni,2,220.21,65.37,505.79
+627,Under Armour Girls' Toddler Spine Surge Runni,4,220.21,92.45,973.29
+957,Diamondback Women's Serene Classic Comfort Bi,1,95.24,14.98,110.21
+957,Diamondback Women's Serene Classic Comfort Bi,2,95.24,21.18,211.65
+957,Diamondback Women's Serene Classic Comfort Bi,4,95.24,29.96,410.9
+1004,Field & Stream Sportsman 16 Gun Fire Safe,1,120.19,20.68,140.88
+1004,Field & Stream Sportsman 16 Gun Fire Safe,2,120.19,29.25,269.64
+1004,Field & Stream Sportsman 16 Gun Fire Safe,4,120.19,41.36,522.14
+1014,O'Brien Men's Neoprene Life Vest,1,400.94,72.0,472.93
+1014,O'Brien Men's Neoprene Life Vest,2,400.94,101.82,903.69
+1014,O'Brien Men's Neoprene Life Vest,4,400.94,143.99,1747.74
+1073,Pelican Sunstream 100 Kayak,1,107.47,19.02,126.48
+1073,Pelican Sunstream 100 Kayak,2,107.47,26.9,241.83
+1073,Pelican Sunstream 100 Kayak,4,107.47,38.04,467.9
