@@ -1,0 +1,13 @@
+model,evaluation,mae,rmse,wape
+SES,Single hold-out (90 days),26.24,31.96,7.41
+SARIMA,Single hold-out (90 days),26.32,31.99,7.43
+Moving Average,Single hold-out (90 days),27.63,35.01,7.8
+XGBoost,Single hold-out (90 days),30.3,36.59,8.56
+Holt-Winters,Single hold-out (90 days),32.77,40.6,9.26
+Naive,Single hold-out (90 days),36.53,47.14,10.32
+Seasonal Naive,Single hold-out (90 days),39.62,49.39,11.19
+SES,Rolling-origin (avg of folds),29.19,37.38,7.83
+SARIMA,Rolling-origin (avg of folds),30.0,38.22,8.04
+Moving Average,Rolling-origin (avg of folds),31.14,39.31,8.35
+Naive,Rolling-origin (avg of folds),33.98,42.76,9.09
+XGBoost,Rolling-origin (avg of folds),30.43,38.87,8.16
