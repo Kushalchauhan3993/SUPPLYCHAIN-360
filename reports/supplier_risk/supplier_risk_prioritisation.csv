@@ -1,0 +1,16 @@
+priority_rank,supplier_id,supplier_name,supplier_risk_score,risk_category,simulated_on_time_rate,contracted_lead_time_days,assigned_products,revenue_share_percentage,dependency_score,priority_score,priority_category,supplier_position,mitigation_recommendation
+1,SUP-002,Supplier 02,27.37,Medium,88.34,19,7,24.08,100.0,56.42,High Priority,Low Risk - High Dependency,"Maintain backup supplier, monitor concentration exposure and establish business continuity plans."
+2,SUP-012,Supplier 12,38.65,Medium,86.35,16,9,17.19,71.38704318936878,51.74,High Priority,Low Risk - High Dependency,"Maintain backup supplier, monitor concentration exposure and establish business continuity plans."
+3,SUP-009,Supplier 09,47.45,High,96.42,29,9,9.69,40.24086378737542,44.57,Medium Priority,High Risk - Low Dependency,"Monitor supplier performance, evaluate alternative suppliers and review delivery commitments."
+4,SUP-005,Supplier 05,32.46,Medium,90.2,17,9,13.42,55.73089700996678,41.77,Medium Priority,Low Risk - High Dependency,"Maintain backup supplier, monitor concentration exposure and establish business continuity plans."
+5,SUP-003,Supplier 03,34.38,Medium,76.33,10,5,12.26,50.91362126245848,40.99,Medium Priority,Low Risk - High Dependency,"Maintain backup supplier, monitor concentration exposure and establish business continuity plans."
+6,SUP-011,Supplier 11,33.13,Medium,79.64,22,7,9.52,39.53488372093024,35.69,Medium Priority,Low Risk - Low Dependency,Continue regular supplier monitoring and periodic performance reviews.
+7,SUP-007,Supplier 07,22.6,Low,83.54,15,10,11.2,46.51162790697674,32.16,Medium Priority,Low Risk - High Dependency,"Maintain backup supplier, monitor concentration exposure and establish business continuity plans."
+8,SUP-013,Supplier 13,46.07,High,76.07,26,11,0.72,2.990033222591362,28.84,Low Priority,High Risk - Low Dependency,"Monitor supplier performance, evaluate alternative suppliers and review delivery commitments."
+9,SUP-014,Supplier 14,47.29,High,78.73,20,2,0.09,0.37375415282392027,28.52,Low Priority,High Risk - Low Dependency,"Monitor supplier performance, evaluate alternative suppliers and review delivery commitments."
+10,SUP-010,Supplier 10,36.3,Medium,93.59,25,8,0.31,1.2873754152823922,22.29,Low Priority,Low Risk - Low Dependency,Continue regular supplier monitoring and periodic performance reviews.
+11,SUP-006,Supplier 06,34.64,Medium,93.23,19,3,0.16,0.664451827242525,21.05,Low Priority,Low Risk - Low Dependency,Continue regular supplier monitoring and periodic performance reviews.
+12,SUP-001,Supplier 01,32.38,Medium,80.43,25,6,0.49,2.0348837209302326,20.24,Low Priority,Low Risk - Low Dependency,Continue regular supplier monitoring and periodic performance reviews.
+13,SUP-004,Supplier 04,25.86,Medium,94.84,27,5,0.31,1.2873754152823922,16.03,Low Priority,Low Risk - Low Dependency,Continue regular supplier monitoring and periodic performance reviews.
+14,SUP-015,Supplier 15,25.48,Medium,91.37,17,4,0.18,0.7475083056478405,15.59,Low Priority,Low Risk - Low Dependency,Continue regular supplier monitoring and periodic performance reviews.
+15,SUP-008,Supplier 08,24.14,Low,98.36,11,5,0.37,1.536544850498339,15.1,Low Priority,Low Risk - Low Dependency,Continue regular supplier monitoring and periodic performance reviews.
