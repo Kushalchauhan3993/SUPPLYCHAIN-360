@@ -1,0 +1,101 @@
+product_card_id,product_name,total_revenue,revenue_percentage,cumulative_revenue_percentage,ABC_Class
+1004,Field & Stream Sportsman 16 Gun Fire Safe,6922854.0303879995,20.21,20.21,A
+365,Perfect Fitness Perfect Rip Deck,4413944.3433251,12.89,33.1,A
+957,Diamondback Women's Serene Classic Comfort Bi,4113925.870854,12.01,45.11,A
+191,Nike Men's Free 5.0+ Running Shoe,3661233.83664472,10.69,55.8,A
+502,Nike Men's Dri-FIT Victory Golf Polo,3143900.0,9.18,64.98,A
+1073,Pelican Sunstream 100 Kayak,3094845.3351125,9.04,74.02,A
+403,Nike Men's CJ Elite 2 TD Football Cleat,2887597.982177,8.43,82.45,B
+1014,O'Brien Men's Neoprene Life Vest,2885595.27353292,8.43,90.88,B
+627,Under Armour Girls' Toddler Spine Surge Runni,1268082.9210892,3.7,94.58,B
+565,adidas Youth Germany Black/Red Away Match Soc,67830.0,0.2,94.78,B
+728,LIJA Women's Eyelet Sleeveless Golf Polo,61490.0,0.18,94.96,B
+44,adidas Men's F10 Messi TRX FG Soccer Cleat,56330.61164488,0.16,95.12,C
+823,Titleist Pro V1x High Numbers Personalized Go,47206.92146286,0.14,95.26,C
+249,Under Armour Women's Micro G Skulpt Running S,46559.591034339996,0.14,95.4,C
+116,Nike Men's Comfort 2 Slide,44585.09062432,0.13,95.53,C
+821,Titleist Pro V1 High Numbers Personalized Gol,44243.491382600005,0.13,95.66,C
+818,Titleist Pro V1x Golf Balls,41415.37052844,0.12,95.78,C
+822,Titleist Pro V1x High Numbers Golf Balls,38392.00052236,0.11,95.89,C
+278,Under Armour Men's Compression EV SL Slide,36576.87057466,0.11,95.99,C
+572,TYR Boys' Team Digi Jammer,35191.2006334,0.1,96.1,C
+771,Clicgear Rovic Cooler Bag,34671.33045858,0.1,96.2,C
+977,ENO Atlas Hammock Straps,29930.019742160002,0.09,96.29,C
+835,Bridgestone e6 Straight Distance NFL Carolina,29686.71978552,0.09,96.37,C
+235,Under Armour Hustle Storm Medium Duffle Bag,29601.54064158,0.09,96.46,C
+276,Under Armour Women's Ignite Slide,29398.80977828,0.09,96.55,C
+828,Bridgestone e6 Straight Distance NFL San Dieg,28982.93982142,0.08,96.63,C
+642,Columbia Men's PFG Anchor Tough T-Shirt,27840.0,0.08,96.71,C
+37,adidas Kids' F5 Messi FG Soccer Cleat,27327.19054016,0.08,96.79,C
+564,Nike Men's Deutschland Weltmeister Winners Bl,27210.0,0.08,96.87,C
+172,Nike Women's Tempo Shorts,27210.0,0.08,96.95,C
+282,Under Armour Women's Ignite PIP VI Slide,27127.519792220002,0.08,97.03,C
+825,Bridgestone e6 Straight Distance NFL Tennesse,25751.94975595,0.08,97.1,C
+885,Team Golf St. Louis Cardinals Putter Grip,23940.41977515,0.07,97.17,C
+906,Team Golf Tennessee Volunteers Putter Grip,22865.849746840002,0.07,97.24,C
+724,LIJA Women's Mid-Length Panel Golf Shorts,22700.0,0.07,97.31,C
+905,Team Golf Texas Longhorns Putter Grip,22366.049832380002,0.07,97.37,C
+273,Under Armour Kids' Mercenary Slide,22252.04978358,0.06,97.44,C
+893,Team Golf Pittsburgh Steelers Putter Grip,22166.12984186,0.06,97.5,C
+886,Team Golf San Francisco Giants Putter Grip,21766.2898108,0.06,97.57,C
+567,adidas Men's Germany Black Crest Away Tee,21475.0,0.06,97.63,C
+778,Bag Boy Beverage Holder,21116.549776390002,0.06,97.69,C
+93,Under Armour Men's Tech II T-Shirt,20866.649801890002,0.06,97.75,C
+646,Merrell Women's Grassbow Sport Hiking Shoe,20697.92999222,0.06,97.81,C
+359,Nike Men's Free TR 5.0 TB Training Shoe,20597.93996418,0.06,97.87,C
+897,Team Golf New England Patriots Putter Grip,20566.76981798,0.06,97.93,C
+917,Glove It Women's Mod Oval 3-Zip Carry All Gol,20450.69974701,0.06,97.99,C
+134,Nike Women's Legend V-Neck T-Shirt,20025.0,0.06,98.05,C
+258,Nike Women's Free 5.0 TR FIT PRT 4 Training S,19567.940017240002,0.06,98.11,C
+135,Nike Dri-FIT Crew Sock 6 Pack,19426.0,0.06,98.16,C
+677,TaylorMade White Smoke IN-12 Putter,19298.06989294,0.06,98.22,C
+607,Garmin Approach S3 Golf GPS Watch,19249.2304235,0.06,98.28,C
+251,Brooks Women's Ghost 6 Running Shoe,19077.88003532,0.06,98.33,C
+804,Glove It Women's Imperial Golf Glove,18810.58979375,0.05,98.39,C
+295,Fitbit The One Wireless Activity & Sleep Trac,18690.64982615,0.05,98.44,C
+78,Nike Kids' Grade School KD VI Basketball Shoe,18598.1399916,0.05,98.5,C
+24,Elevation Training Mask 2.0,18477.6899717,0.05,98.55,C
+981,The North Face Women's Recon Backpack,17919.0,0.05,98.6,C
+703,Top Flite Women's 2014 XL Hybrid,17731.12981181,0.05,98.65,C
+306,Polar FT4 Heart Rate Monitor,17638.04005408,0.05,98.71,C
+777,Bag Boy M330 Push Cart,16637.919929480002,0.05,98.75,C
+810,Glove It Women's Mod Oval Golf Glove,16031.97982176,0.05,98.8,C
+797,Hirzl Women's Soffft Flex Golf Glove,15993.10980566,0.05,98.85,C
+730,LIJA Women's Argyle Golf Polo,15600.0,0.05,98.89,C
+926,Glove It Imperial Golf Towel,14870.69978864,0.04,98.94,C
+924,Glove It Urban Brick Golf Towel,14151.14979326,0.04,98.98,C
+303,Garmin Forerunner 910XT GPS Watch,13999.649657,0.04,99.02,C
+1059,Pelican Maverick 100X Kayak,13999.599608,0.04,99.06,C
+671,Cleveland Golf Collegiate My Custom Wedge 588,13649.3503575,0.04,99.1,C
+773,Titleist Small Wheeled Travel Cover,13499.460297,0.04,99.14,C
+305,Mio ALPHA Heart Rate Monitor/Sport Watch,13333.0,0.04,99.18,C
+793,Hirzl Women's Hybrid Golf Glove,13311.11981353,0.04,99.22,C
+792,Hirzl Men's Hybrid Golf Glove,12951.35980753,0.04,99.25,C
+203,GoPro HERO3+ Black Edition Camera,12799.6796864,0.04,99.29,C
+625,Nike Men's Kobe IX Elite Low Basketball Shoe,12599.3703465,0.04,99.33,C
+216,Yakima DoubleDown Ace Hitch Mount 4-Bike Rack,12096.0,0.04,99.36,C
+208,SOLE E35 Elliptical,11999.93994,0.04,99.4,C
+858,GolfBuddy VT3 GPS Watch,11799.4103245,0.03,99.43,C
+786,TaylorMade 2014 Purelite Stand Bag,11699.3503575,0.03,99.47,C
+691,MDGolf Pittsburgh Penguins Putter,11598.549881160001,0.03,99.5,C
+364,Total Gym 1400,10799.639647200001,0.03,99.53,C
+845,Garmin Approach S4 Golf GPS Watch,10799.639647200001,0.03,99.56,C
+35,adidas Brazuca 2014 Official Match Ball,10399.3503575,0.03,99.59,C
+743,Ogio Race Golf Shoes,10369.3903355,0.03,99.63,C
+768,Titleist Club Glove Travel Cover,10199.6596668,0.03,99.65,C
+647,Merrell Women's Siren Mid Waterproof Hiking B,9449.300385,0.03,99.68,C
+666,Merrell Men's All Out Flash Trail Running Sho,9349.149821500001,0.03,99.71,C
+982,insta-bed Neverflat Air Mattress,8999.40033,0.03,99.74,C
+127,Stiga Master Series ST3100 Competition Indoor,8909.7297354,0.03,99.76,C
+775,Clicgear 8.0 Shoe Brush,8871.119937156,0.03,99.79,C
+715,TaylorMade Women's RBZ SL Rescue,8839.320373999999,0.03,99.81,C
+58,Diamondback Boys' Insight 24 Performance Hybr,8699.709715800002,0.03,99.84,C
+61,Diamondback Girls' Clarity 24 Hybrid Bike 201,8399.7197256,0.02,99.86,C
+705,Cleveland Golf Women's 588 RTX CB Satin Chrom,8399.299853,0.02,99.89,C
+725,LIJA Women's Button Golf Dress,8208.0,0.02,99.91,C
+19,Nike Men's Fingertrap Max Training Shoe,7999.3598656,0.02,99.94,C
+652,Merrell Women's Grassbow Sport Waterproof Hik,7539.420319,0.02,99.96,C
+311,Polar Loop Activity Tracker,5937.2998326,0.02,99.97,C
+226,Bowflex SelectTech 1090 Dumbbells,4199.9299314,0.01,99.99,C
+860,Bushnell Pro X7 Jolt Slope Rangefinder,2399.9599608,0.01,99.99,C
+60,SOLE E25 Elliptical,1999.9799804,0.01,100.0,C
