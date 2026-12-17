@@ -1,0 +1,101 @@
+product_card_id,product_name,category_name,total_units_sold,total_order_lines,average_quantity_per_line,first_sale_date,last_sale_date
+365,Perfect Fitness Perfect Rip Deck,Cleats,73578,24478,3.0058828335648338,2015-01-01 01:03:00,2017-09-30 23:17:00
+502,Nike Men's Dri-FIT Victory Golf Polo,Women's Apparel,62878,21008,2.993050266565118,2015-01-01 00:21:00,2017-09-30 23:38:00
+1014,O'Brien Men's Neoprene Life Vest,Indoor/Outdoor Games,57735,19273,2.995641571109843,2015-01-01 01:03:00,2017-09-30 23:38:00
+191,Nike Men's Free 5.0+ Running Shoe,Cardio Equipment,36616,12147,3.0144068494278424,2015-01-01 02:48:00,2017-09-30 23:38:00
+627,Under Armour Girls' Toddler Spine Surge Runni,Shop By Sport,31710,10608,2.9892533936651584,2015-01-01 03:30:00,2017-09-30 22:35:00
+403,Nike Men's CJ Elite 2 TD Football Cleat,Men's Footwear,22214,22214,1.0,2015-01-01 00:21:00,2017-09-30 23:38:00
+1004,Field & Stream Sportsman 16 Gun Fire Safe,Fishing,17308,17308,1.0,2015-01-01 04:33:00,2017-09-30 21:11:00
+1073,Pelican Sunstream 100 Kayak,Water Sports,15475,15475,1.0,2015-01-01 00:21:00,2017-09-30 23:17:00
+957,Diamondback Women's Serene Classic Comfort Bi,Camping & Hiking,13714,13714,1.0,2015-01-01 00:00:00,2017-09-30 23:59:00
+977,ENO Atlas Hammock Straps,Hunting & Shooting,998,323,3.0897832817337463,2015-01-04 07:31:00,2017-04-18 17:02:00
+116,Nike Men's Comfort 2 Slide,Tennis & Racquet,991,328,3.0213414634146343,2015-01-05 07:21:00,2017-04-20 18:05:00
+565,adidas Youth Germany Black/Red Away Match Soc,Girls' Apparel,969,314,3.0859872611464967,2015-01-02 13:08:00,2017-04-20 10:02:00
+885,Team Golf St. Louis Cardinals Putter Grip,Accessories,958,313,3.060702875399361,2015-01-15 09:47:00,2017-04-22 13:32:00
+728,LIJA Women's Eyelet Sleeveless Golf Polo,Golf Shoes,946,309,3.0614886731391584,2015-01-06 18:23:00,2017-04-19 14:46:00
+804,Glove It Women's Imperial Golf Glove,Golf Balls,941,307,3.0651465798045603,2015-01-03 00:20:00,2017-04-19 18:37:00
+44,adidas Men's F10 Messi TRX FG Soccer Cleat,Baseball & Softball,939,305,3.078688524590164,2015-01-08 20:50:00,2017-04-21 23:52:00
+917,Glove It Women's Mod Oval 3-Zip Carry All Gol,Trade-In,930,295,3.152542372881356,2015-01-01 03:09:00,2017-04-22 12:08:00
+926,Glove It Imperial Golf Towel,Trade-In,930,302,3.0794701986754967,2015-01-01 02:06:00,2017-04-22 19:08:00
+642,Columbia Men's PFG Anchor Tough T-Shirt,Shop By Sport,928,304,3.0526315789473686,2015-01-02 14:53:00,2017-04-21 22:28:00
+835,Bridgestone e6 Straight Distance NFL Carolina,Electronics,928,308,3.012987012987013,2015-01-02 00:52:00,2017-04-21 02:51:00
+276,Under Armour Women's Ignite Slide,Electronics,919,311,2.954983922829582,2015-01-01 04:12:00,2017-04-19 06:21:00
+906,Team Golf Tennessee Volunteers Putter Grip,Accessories,915,300,3.05,2015-01-01 12:36:00,2017-04-14 17:03:00
+823,Titleist Pro V1x High Numbers Personalized Go,Electronics,908,306,2.9673202614379086,2015-01-04 11:01:00,2017-04-21 18:37:00
+172,Nike Women's Tempo Shorts,Cardio Equipment,907,318,2.852201257861635,2015-01-04 00:52:00,2017-04-22 18:26:00
+564,Nike Men's Deutschland Weltmeister Winners Bl,Girls' Apparel,907,298,3.0436241610738257,2015-01-03 01:02:00,2017-04-21 14:45:00
+828,Bridgestone e6 Straight Distance NFL San Dieg,Electronics,906,310,2.92258064516129,2015-01-01 04:54:00,2017-04-21 04:57:00
+905,Team Golf Texas Longhorns Putter Grip,Accessories,895,299,2.9933110367892977,2015-01-03 15:03:00,2017-04-21 03:12:00
+797,Hirzl Women's Soffft Flex Golf Glove,Golf Balls,889,298,2.9832214765100673,2015-01-03 07:21:00,2017-04-21 06:21:00
+775,Clicgear 8.0 Shoe Brush,Golf Gloves,888,285,3.1157894736842104,2015-01-01 19:58:00,2017-04-19 00:24:00
+793,Hirzl Women's Hybrid Golf Glove,Golf Balls,888,311,2.855305466237942,2015-01-09 05:35:00,2017-04-21 03:33:00
+893,Team Golf Pittsburgh Steelers Putter Grip,Accessories,887,295,3.006779661016949,2015-01-08 09:58:00,2017-04-21 13:42:00
+703,Top Flite Women's 2014 XL Hybrid,Golf Apparel,887,303,2.927392739273927,2015-01-06 19:26:00,2017-04-21 14:03:00
+924,Glove It Urban Brick Golf Towel,Trade-In,885,300,2.95,2015-01-01 15:24:00,2017-04-20 10:02:00
+135,Nike Dri-FIT Crew Sock 6 Pack,Hockey,883,308,2.866883116883117,2015-01-02 16:17:00,2017-04-20 10:44:00
+572,TYR Boys' Team Digi Jammer,Girls' Apparel,880,300,2.933333333333333,2015-01-02 00:52:00,2017-04-18 23:00:00
+886,Team Golf San Francisco Giants Putter Grip,Accessories,871,292,2.982876712328767,2015-01-01 16:27:00,2017-04-21 20:43:00
+771,Clicgear Rovic Cooler Bag,Golf Gloves,867,284,3.0528169014084505,2015-01-03 16:27:00,2017-04-22 08:58:00
+792,Hirzl Men's Hybrid Golf Glove,Golf Balls,864,282,3.0638297872340425,2015-01-03 04:54:00,2017-04-21 12:39:00
+818,Titleist Pro V1x Golf Balls,Electronics,863,291,2.9656357388316152,2015-01-04 13:50:00,2017-04-18 01:37:00
+567,adidas Men's Germany Black Crest Away Tee,Girls' Apparel,859,289,2.972318339100346,2015-01-05 13:39:00,2017-04-12 18:48:00
+821,Titleist Pro V1 High Numbers Personalized Gol,Electronics,851,292,2.914383561643836,2015-01-01 19:37:00,2017-04-21 00:24:00
+282,Under Armour Women's Ignite PIP VI Slide,Electronics,848,285,2.975438596491228,2015-01-05 12:36:00,2017-04-22 11:05:00
+249,Under Armour Women's Micro G Skulpt Running S,Boxing & MMA,847,287,2.951219512195122,2015-01-08 23:17:00,2017-04-22 19:50:00
+235,Under Armour Hustle Storm Medium Duffle Bag,Fitness Accessories,846,299,2.82943143812709,2015-01-03 12:15:00,2017-04-18 10:23:00
+778,Bag Boy Beverage Holder,Golf Gloves,845,279,3.028673835125448,2015-01-02 08:13:00,2017-04-18 02:40:00
+93,Under Armour Men's Tech II T-Shirt,Lacrosse,835,280,2.982142857142857,2015-01-01 05:36:00,2017-04-18 12:50:00
+897,Team Golf New England Patriots Putter Grip,Accessories,823,281,2.9288256227758005,2015-01-01 01:03:00,2017-04-22 12:29:00
+278,Under Armour Men's Compression EV SL Slide,Electronics,813,280,2.9035714285714285,2015-01-02 14:11:00,2017-04-22 20:53:00
+825,Bridgestone e6 Straight Distance NFL Tennesse,Electronics,805,257,3.132295719844358,2015-01-01 14:00:00,2017-04-04 10:45:00
+810,Glove It Women's Mod Oval Golf Glove,Golf Balls,802,277,2.895306859205776,2015-01-01 05:36:00,2017-04-22 05:49:00
+134,Nike Women's Legend V-Neck T-Shirt,Hockey,801,279,2.870967741935484,2015-01-01 03:51:00,2017-04-22 22:38:00
+822,Titleist Pro V1x High Numbers Golf Balls,Electronics,800,265,3.018867924528302,2015-01-04 01:34:00,2017-04-22 20:11:00
+273,Under Armour Kids' Mercenary Slide,Electronics,795,251,3.1673306772908365,2015-01-06 04:43:00,2017-04-22 03:22:00
+37,adidas Kids' F5 Messi FG Soccer Cleat,Baseball & Softball,781,262,2.980916030534351,2015-01-01 07:00:00,2017-04-22 22:59:00
+24,Elevation Training Mask 2.0,Soccer,231,74,3.1216216216216215,2017-04-23 04:15:00,2017-09-08 03:42:00
+724,LIJA Women's Mid-Length Panel Golf Shorts,Golf Shoes,227,73,3.1095890410958904,2017-04-23 19:18:00,2017-09-07 16:29:00
+251,Brooks Women's Ghost 6 Running Shoe,Boxing & MMA,212,66,3.212121212121212,2017-04-25 16:51:00,2017-09-09 04:13:00
+777,Bag Boy M330 Push Cart,Golf Gloves,208,69,3.0144927536231885,2017-04-27 17:33:00,2017-09-11 01:25:00
+646,Merrell Women's Grassbow Sport Hiking Shoe,Men's Golf Clubs,207,70,2.9571428571428573,2017-04-23 20:22:00,2017-09-11 01:46:00
+258,Nike Women's Free 5.0 TR FIT PRT 4 Training S,Boxing & MMA,206,70,2.942857142857143,2017-04-25 09:30:00,2017-09-09 16:29:00
+359,Nike Men's Free TR 5.0 TB Training Shoe,As Seen on  TV!,206,68,3.0294117647058822,2017-04-29 03:32:00,2017-09-09 21:23:00
+306,Polar FT4 Heart Rate Monitor,Kids' Golf Clubs,196,60,3.2666666666666666,2017-04-23 20:01:00,2017-09-10 20:10:00
+730,LIJA Women's Argyle Golf Polo,Golf Shoes,195,66,2.9545454545454546,2017-04-24 11:04:00,2017-09-10 07:12:00
+677,TaylorMade White Smoke IN-12 Putter,Women's Golf Clubs,193,63,3.0634920634920637,2017-04-28 07:13:00,2017-09-10 08:15:00
+295,Fitbit The One Wireless Activity & Sleep Trac,Kids' Golf Clubs,187,62,3.0161290322580645,2017-04-25 13:00:00,2017-09-09 10:11:00
+78,Nike Kids' Grade School KD VI Basketball Shoe,Lacrosse,186,63,2.9523809523809526,2017-04-25 22:27:00,2017-09-10 13:30:00
+981,The North Face Women's Recon Backpack,Hunting & Shooting,181,57,3.175438596491228,2017-04-23 05:18:00,2017-09-08 13:52:00
+691,MDGolf Pittsburgh Penguins Putter,Women's Golf Clubs,145,53,2.7358490566037736,2017-04-23 07:24:00,2017-08-31 17:01:00
+666,Merrell Men's All Out Flash Trail Running Sho,Men's Golf Clubs,85,85,1.0,2017-04-23 01:26:00,2017-09-10 06:30:00
+607,Garmin Approach S3 Golf GPS Watch,Trade-In,77,77,1.0,2017-04-25 01:47:00,2017-09-08 05:06:00
+725,LIJA Women's Button Golf Dress,Golf Shoes,76,76,1.0,2017-04-23 01:47:00,2017-09-10 19:49:00
+705,Cleveland Golf Women's 588 RTX CB Satin Chrom,Golf Apparel,70,70,1.0,2017-04-23 09:09:00,2017-09-10 13:30:00
+647,Merrell Women's Siren Mid Waterproof Hiking B,Men's Golf Clubs,70,70,1.0,2017-04-24 07:13:00,2017-09-10 15:58:00
+715,TaylorMade Women's RBZ SL Rescue,Golf Apparel,68,68,1.0,2017-04-23 21:46:00,2017-09-08 09:18:00
+305,Mio ALPHA Heart Rate Monitor/Sport Watch,Kids' Golf Clubs,67,67,1.0,2017-04-25 16:09:00,2017-09-09 09:50:00
+786,TaylorMade 2014 Purelite Stand Bag,Golf Gloves,65,65,1.0,2017-04-25 16:51:00,2017-09-09 01:04:00
+35,adidas Brazuca 2014 Official Match Ball,Baseball & Softball,65,65,1.0,2017-04-24 16:41:00,2017-09-11 00:22:00
+671,Cleveland Golf Collegiate My Custom Wedge 588,Women's Golf Clubs,65,65,1.0,2017-04-25 13:00:00,2017-09-09 13:20:00
+216,Yakima DoubleDown Ace Hitch Mount 4-Bike Rack,Strength Training,64,64,1.0,2017-04-24 17:44:00,2017-09-09 11:14:00
+19,Nike Men's Fingertrap Max Training Shoe,Soccer,64,64,1.0,2017-04-24 15:59:00,2017-09-10 22:37:00
+625,Nike Men's Kobe IX Elite Low Basketball Shoe,Shop By Sport,63,63,1.0,2017-04-23 04:57:00,2017-09-10 20:52:00
+743,Ogio Race Golf Shoes,Golf Bags & Carts,61,61,1.0,2017-04-24 14:56:00,2017-08-31 10:01:00
+982,insta-bed Neverflat Air Mattress,Hunting & Shooting,60,60,1.0,2017-04-23 10:33:00,2017-09-09 10:32:00
+858,GolfBuddy VT3 GPS Watch,Kids' Golf Clubs,59,59,1.0,2017-04-23 03:33:00,2017-09-09 08:05:00
+652,Merrell Women's Grassbow Sport Waterproof Hik,Men's Golf Clubs,58,58,1.0,2017-04-23 18:36:00,2017-09-09 01:46:00
+311,Polar Loop Activity Tracker,Kids' Golf Clubs,54,54,1.0,2017-04-25 22:06:00,2017-09-09 06:41:00
+773,Titleist Small Wheeled Travel Cover,Golf Gloves,54,54,1.0,2017-04-26 15:37:00,2017-09-10 10:21:00
+1059,Pelican Maverick 100X Kayak,Water Sports,40,40,1.0,2017-09-11 11:56:00,2017-09-29 04:12:00
+364,Total Gym 1400,Cleats,36,36,1.0,2017-09-11 11:35:00,2017-09-29 02:27:00
+845,Garmin Approach S4 Golf GPS Watch,Kids' Golf Clubs,36,36,1.0,2017-09-11 15:05:00,2017-09-29 09:27:00
+303,Garmin Forerunner 910XT GPS Watch,Kids' Golf Clubs,35,35,1.0,2017-09-11 15:05:00,2017-09-28 10:41:00
+768,Titleist Club Glove Travel Cover,Golf Gloves,34,34,1.0,2017-09-12 09:18:00,2017-09-29 12:57:00
+203,GoPro HERO3+ Black Edition Camera,Strength Training,32,32,1.0,2017-09-11 05:16:00,2017-09-29 16:27:00
+58,Diamondback Boys' Insight 24 Performance Hybr,Basketball,29,29,1.0,2017-09-11 12:38:00,2017-09-29 06:18:00
+61,Diamondback Girls' Clarity 24 Hybrid Bike 201,Basketball,28,28,1.0,2017-09-11 22:05:00,2017-09-28 20:29:00
+127,Stiga Master Series ST3100 Competition Indoor,Hockey,27,27,1.0,2017-09-11 14:02:00,2017-09-28 13:29:00
+226,Bowflex SelectTech 1090 Dumbbells,Fitness Accessories,7,7,1.0,2017-09-29 17:10:00,2017-09-30 20:50:00
+208,SOLE E35 Elliptical,Strength Training,6,6,1.0,2017-09-29 21:22:00,2017-09-30 23:38:00
+860,Bushnell Pro X7 Jolt Slope Rangefinder,Kids' Golf Clubs,4,4,1.0,2017-09-30 09:58:00,2017-09-30 21:53:00
+60,SOLE E25 Elliptical,Basketball,2,2,1.0,2017-09-30 04:22:00,2017-09-30 22:35:00
