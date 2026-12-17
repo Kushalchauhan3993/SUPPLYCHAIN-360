@@ -1,0 +1,10 @@
+product_card_id,product_name,ABC_Class,demand_pattern,average_weekly_demand,weekly_demand_std,lead_time_weeks,safety_stock,reorder_point,EOQ_units,unit_price
+191,Nike Men's Free 5.0+ Running Shoe,A,Smooth,254.28,30.51,2,70.96,579.52,258,99.99
+365,Perfect Fitness Perfect Rip Deck,A,Smooth,510.96,44.98,2,104.64,1126.56,471,59.99
+403,Nike Men's CJ Elite 2 TD Football Cleat,B,Smooth,154.26,16.13,2,37.52,346.05,176,129.99
+502,Nike Men's Dri-FIT Victory Golf Polo,A,Smooth,436.65,45.08,2,104.87,978.18,477,50.0
+627,Under Armour Girls' Toddler Spine Surge Runni,B,Smooth,220.21,28.1,2,65.37,505.79,379,39.99
+957,Diamondback Women's Serene Classic Comfort Bi,A,Smooth,95.24,9.11,2,21.18,211.65,91,299.98
+1004,Field & Stream Sportsman 16 Gun Fire Safe,A,Smooth,120.19,12.57,2,29.25,269.64,89,399.98
+1014,O'Brien Men's Neoprene Life Vest,B,Smooth,400.94,43.77,2,101.82,903.69,457,49.98
+1073,Pelican Sunstream 100 Kayak,A,Smooth,107.47,11.56,2,26.9,241.83,119,199.99
