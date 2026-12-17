@@ -1,0 +1,5 @@
+delivery_status,total_orders,avg_actual_shipping_days,avg_scheduled_shipping_days,late_delivery_risk
+Advance shipping,15127,2.4981486824389307,4.0,0.0
+Late delivery,36048,4.089253058791436,2.471069036240743,100.0
+Shipping canceled,2855,3.4766572091823575,2.9039205571318027,0.0
+Shipping on time,11722,2.975214312336936,2.975214312336936,0.0
