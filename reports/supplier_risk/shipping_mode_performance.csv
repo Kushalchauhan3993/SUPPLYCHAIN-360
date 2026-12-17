@@ -1,0 +1,5 @@
+shipping_mode,total_deliveries,late_deliveries,early_deliveries,on_time_deliveries,late_percentage,on_time_percentage
+First Class,25270,25270,0,0,100.0,0.0
+Second Class,32188,25688,0,6500,79.81,20.19
+Same Day,8851,4223,0,4628,47.71,52.29
+Standard Class,98263,39087,39625,19551,39.78,60.22
