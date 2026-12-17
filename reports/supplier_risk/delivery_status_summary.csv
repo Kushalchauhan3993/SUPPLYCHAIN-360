@@ -1,0 +1,5 @@
+delivery_status,order_lines,percentage
+Late delivery,94268,54.82
+Advance shipping,39625,23.04
+Shipping on time,30679,17.84
+Shipping canceled,7390,4.3
