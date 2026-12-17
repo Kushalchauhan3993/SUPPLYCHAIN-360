@@ -1,0 +1,16 @@
+supplier_id,supplier_name,affected_products,affected_revenue,revenue_at_risk_percentage,affected_units,scenario,simulation_flag
+SUP-002,Supplier 02,7,8248151.56176004,24.08,49433,Complete supplier disruption,True
+SUP-012,Supplier 12,9,5886554.78511296,17.19,82341,Complete supplier disruption,True
+SUP-005,Supplier 05,9,4595177.8757043,13.42,78326,Complete supplier disruption,True
+SUP-003,Supplier 03,5,4200403.7413613405,12.26,15427,Complete supplier disruption,True
+SUP-007,Supplier 07,10,3835475.6154815555,11.2,43873,Complete supplier disruption,True
+SUP-009,Supplier 09,9,3319511.95104427,9.69,66715,Complete supplier disruption,True
+SUP-011,Supplier 11,7,3260336.08666444,9.52,17900,Complete supplier disruption,True
+SUP-013,Supplier 13,11,246434.86965972,0.72,6420,Complete supplier disruption,True
+SUP-001,Supplier 01,6,169526.26209448,0.49,3907,Complete supplier disruption,True
+SUP-008,Supplier 08,5,127907.13992393001,0.37,2255,Complete supplier disruption,True
+SUP-004,Supplier 04,5,106706.84133649,0.31,2622,Complete supplier disruption,True
+SUP-010,Supplier 10,8,105786.55902171001,0.31,2128,Complete supplier disruption,True
+SUP-015,Supplier 15,4,60814.87930067001,0.18,2012,Complete supplier disruption,True
+SUP-006,Supplier 06,3,55525.48003916,0.16,1116,Complete supplier disruption,True
+SUP-014,Supplier 14,2,29951.879687350003,0.09,812,Complete supplier disruption,True
