@@ -1,0 +1,16 @@
+supplier_id,supplier_name,region,contracted_lead_time_days,simulated_reliability,simulated_capacity,total_simulated_orders,simulated_on_time_orders,simulated_late_orders,simulated_on_time_rate
+SUP-001,Supplier 01,North America,25,80.45,93028,516,415,101,80.43
+SUP-002,Supplier 02,South America,19,88.31,77029,746,659,87,88.34
+SUP-003,Supplier 03,Asia,10,76.53,42998,245,187,58,76.33
+SUP-004,Supplier 04,Europe,27,94.86,97076,911,864,47,94.84
+SUP-005,Supplier 05,Europe,17,90.16,46976,551,497,54,90.2
+SUP-006,Supplier 06,South America,19,93.19,39324,945,881,64,93.23
+SUP-007,Supplier 07,North America,15,83.51,91499,237,198,39,83.54
+SUP-008,Supplier 08,Asia,11,98.3,43341,548,539,9,98.36
+SUP-009,Supplier 09,North America,29,96.43,16870,727,701,26,96.42
+SUP-010,Supplier 10,North America,25,93.68,52260,546,511,35,93.59
+SUP-011,Supplier 11,Asia,22,79.67,81611,501,399,102,79.64
+SUP-012,Supplier 12,South America,16,86.2,27052,249,215,34,86.35
+SUP-013,Supplier 13,Asia,26,76.05,51665,443,337,106,76.07
+SUP-014,Supplier 14,South America,20,78.7,21693,315,248,67,78.73
+SUP-015,Supplier 15,Asia,17,91.39,71783,371,339,32,91.37
