@@ -1,0 +1,721 @@
+product_card_id,product_name,date,model,actual_demand,predicted_demand,absolute_error
+44,adidas Men's F10 Messi TRX FG Soccer Cleat,2017-07-16,SES,0.0,4.628652426560772,4.628652426560772
+44,adidas Men's F10 Messi TRX FG Soccer Cleat,2017-07-23,SES,0.0,4.628652426560772,4.628652426560772
+44,adidas Men's F10 Messi TRX FG Soccer Cleat,2017-07-30,SES,0.0,4.628652426560772,4.628652426560772
+44,adidas Men's F10 Messi TRX FG Soccer Cleat,2017-08-06,SES,0.0,4.628652426560772,4.628652426560772
+44,adidas Men's F10 Messi TRX FG Soccer Cleat,2017-08-13,SES,0.0,4.628652426560772,4.628652426560772
+44,adidas Men's F10 Messi TRX FG Soccer Cleat,2017-08-20,SES,0.0,4.628652426560772,4.628652426560772
+44,adidas Men's F10 Messi TRX FG Soccer Cleat,2017-08-27,SES,0.0,4.628652426560772,4.628652426560772
+44,adidas Men's F10 Messi TRX FG Soccer Cleat,2017-09-03,SES,0.0,4.628652426560772,4.628652426560772
+44,adidas Men's F10 Messi TRX FG Soccer Cleat,2017-09-10,SES,0.0,4.628652426560772,4.628652426560772
+44,adidas Men's F10 Messi TRX FG Soccer Cleat,2017-09-17,SES,0.0,4.628652426560772,4.628652426560772
+44,adidas Men's F10 Messi TRX FG Soccer Cleat,2017-09-24,SES,0.0,4.628652426560772,4.628652426560772
+44,adidas Men's F10 Messi TRX FG Soccer Cleat,2017-10-01,SES,0.0,4.628652426560772,4.628652426560772
+44,adidas Men's F10 Messi TRX FG Soccer Cleat,2017-07-16,Moving Average,0.0,0.0,0.0
+44,adidas Men's F10 Messi TRX FG Soccer Cleat,2017-07-23,Moving Average,0.0,0.0,0.0
+44,adidas Men's F10 Messi TRX FG Soccer Cleat,2017-07-30,Moving Average,0.0,0.0,0.0
+44,adidas Men's F10 Messi TRX FG Soccer Cleat,2017-08-06,Moving Average,0.0,0.0,0.0
+44,adidas Men's F10 Messi TRX FG Soccer Cleat,2017-08-13,Moving Average,0.0,0.0,0.0
+44,adidas Men's F10 Messi TRX FG Soccer Cleat,2017-08-20,Moving Average,0.0,0.0,0.0
+44,adidas Men's F10 Messi TRX FG Soccer Cleat,2017-08-27,Moving Average,0.0,0.0,0.0
+44,adidas Men's F10 Messi TRX FG Soccer Cleat,2017-09-03,Moving Average,0.0,0.0,0.0
+44,adidas Men's F10 Messi TRX FG Soccer Cleat,2017-09-10,Moving Average,0.0,0.0,0.0
+44,adidas Men's F10 Messi TRX FG Soccer Cleat,2017-09-17,Moving Average,0.0,0.0,0.0
+44,adidas Men's F10 Messi TRX FG Soccer Cleat,2017-09-24,Moving Average,0.0,0.0,0.0
+44,adidas Men's F10 Messi TRX FG Soccer Cleat,2017-10-01,Moving Average,0.0,0.0,0.0
+44,adidas Men's F10 Messi TRX FG Soccer Cleat,2017-07-16,Croston,0.0,8.081724198771564,8.081724198771564
+44,adidas Men's F10 Messi TRX FG Soccer Cleat,2017-07-23,Croston,0.0,8.081724198771564,8.081724198771564
+44,adidas Men's F10 Messi TRX FG Soccer Cleat,2017-07-30,Croston,0.0,8.081724198771564,8.081724198771564
+44,adidas Men's F10 Messi TRX FG Soccer Cleat,2017-08-06,Croston,0.0,8.081724198771564,8.081724198771564
+44,adidas Men's F10 Messi TRX FG Soccer Cleat,2017-08-13,Croston,0.0,8.081724198771564,8.081724198771564
+44,adidas Men's F10 Messi TRX FG Soccer Cleat,2017-08-20,Croston,0.0,8.081724198771564,8.081724198771564
+44,adidas Men's F10 Messi TRX FG Soccer Cleat,2017-08-27,Croston,0.0,8.081724198771564,8.081724198771564
+44,adidas Men's F10 Messi TRX FG Soccer Cleat,2017-09-03,Croston,0.0,8.081724198771564,8.081724198771564
+44,adidas Men's F10 Messi TRX FG Soccer Cleat,2017-09-10,Croston,0.0,8.081724198771564,8.081724198771564
+44,adidas Men's F10 Messi TRX FG Soccer Cleat,2017-09-17,Croston,0.0,8.081724198771564,8.081724198771564
+44,adidas Men's F10 Messi TRX FG Soccer Cleat,2017-09-24,Croston,0.0,8.081724198771564,8.081724198771564
+44,adidas Men's F10 Messi TRX FG Soccer Cleat,2017-10-01,Croston,0.0,8.081724198771564,8.081724198771564
+116,Nike Men's Comfort 2 Slide,2017-07-16,SES,0.0,2.6807631293695335,2.6807631293695335
+116,Nike Men's Comfort 2 Slide,2017-07-23,SES,0.0,2.6807631293695335,2.6807631293695335
+116,Nike Men's Comfort 2 Slide,2017-07-30,SES,0.0,2.6807631293695335,2.6807631293695335
+116,Nike Men's Comfort 2 Slide,2017-08-06,SES,0.0,2.6807631293695335,2.6807631293695335
+116,Nike Men's Comfort 2 Slide,2017-08-13,SES,0.0,2.6807631293695335,2.6807631293695335
+116,Nike Men's Comfort 2 Slide,2017-08-20,SES,0.0,2.6807631293695335,2.6807631293695335
+116,Nike Men's Comfort 2 Slide,2017-08-27,SES,0.0,2.6807631293695335,2.6807631293695335
+116,Nike Men's Comfort 2 Slide,2017-09-03,SES,0.0,2.6807631293695335,2.6807631293695335
+116,Nike Men's Comfort 2 Slide,2017-09-10,SES,0.0,2.6807631293695335,2.6807631293695335
+116,Nike Men's Comfort 2 Slide,2017-09-17,SES,0.0,2.6807631293695335,2.6807631293695335
+116,Nike Men's Comfort 2 Slide,2017-09-24,SES,0.0,2.6807631293695335,2.6807631293695335
+116,Nike Men's Comfort 2 Slide,2017-10-01,SES,0.0,2.6807631293695335,2.6807631293695335
+116,Nike Men's Comfort 2 Slide,2017-07-16,Moving Average,0.0,0.0,0.0
+116,Nike Men's Comfort 2 Slide,2017-07-23,Moving Average,0.0,0.0,0.0
+116,Nike Men's Comfort 2 Slide,2017-07-30,Moving Average,0.0,0.0,0.0
+116,Nike Men's Comfort 2 Slide,2017-08-06,Moving Average,0.0,0.0,0.0
+116,Nike Men's Comfort 2 Slide,2017-08-13,Moving Average,0.0,0.0,0.0
+116,Nike Men's Comfort 2 Slide,2017-08-20,Moving Average,0.0,0.0,0.0
+116,Nike Men's Comfort 2 Slide,2017-08-27,Moving Average,0.0,0.0,0.0
+116,Nike Men's Comfort 2 Slide,2017-09-03,Moving Average,0.0,0.0,0.0
+116,Nike Men's Comfort 2 Slide,2017-09-10,Moving Average,0.0,0.0,0.0
+116,Nike Men's Comfort 2 Slide,2017-09-17,Moving Average,0.0,0.0,0.0
+116,Nike Men's Comfort 2 Slide,2017-09-24,Moving Average,0.0,0.0,0.0
+116,Nike Men's Comfort 2 Slide,2017-10-01,Moving Average,0.0,0.0,0.0
+116,Nike Men's Comfort 2 Slide,2017-07-16,Croston,0.0,7.833424415410763,7.833424415410763
+116,Nike Men's Comfort 2 Slide,2017-07-23,Croston,0.0,7.833424415410763,7.833424415410763
+116,Nike Men's Comfort 2 Slide,2017-07-30,Croston,0.0,7.833424415410763,7.833424415410763
+116,Nike Men's Comfort 2 Slide,2017-08-06,Croston,0.0,7.833424415410763,7.833424415410763
+116,Nike Men's Comfort 2 Slide,2017-08-13,Croston,0.0,7.833424415410763,7.833424415410763
+116,Nike Men's Comfort 2 Slide,2017-08-20,Croston,0.0,7.833424415410763,7.833424415410763
+116,Nike Men's Comfort 2 Slide,2017-08-27,Croston,0.0,7.833424415410763,7.833424415410763
+116,Nike Men's Comfort 2 Slide,2017-09-03,Croston,0.0,7.833424415410763,7.833424415410763
+116,Nike Men's Comfort 2 Slide,2017-09-10,Croston,0.0,7.833424415410763,7.833424415410763
+116,Nike Men's Comfort 2 Slide,2017-09-17,Croston,0.0,7.833424415410763,7.833424415410763
+116,Nike Men's Comfort 2 Slide,2017-09-24,Croston,0.0,7.833424415410763,7.833424415410763
+116,Nike Men's Comfort 2 Slide,2017-10-01,Croston,0.0,7.833424415410763,7.833424415410763
+191,Nike Men's Free 5.0+ Running Shoe,2017-07-16,SES,232.0,241.58548071562817,9.585480715628165
+191,Nike Men's Free 5.0+ Running Shoe,2017-07-23,SES,291.0,241.58548071562817,49.414519284371835
+191,Nike Men's Free 5.0+ Running Shoe,2017-07-30,SES,279.0,241.58548071562817,37.414519284371835
+191,Nike Men's Free 5.0+ Running Shoe,2017-08-06,SES,233.0,241.58548071562817,8.585480715628165
+191,Nike Men's Free 5.0+ Running Shoe,2017-08-13,SES,250.0,241.58548071562817,8.414519284371835
+191,Nike Men's Free 5.0+ Running Shoe,2017-08-20,SES,251.0,241.58548071562817,9.414519284371835
+191,Nike Men's Free 5.0+ Running Shoe,2017-08-27,SES,247.0,241.58548071562817,5.414519284371835
+191,Nike Men's Free 5.0+ Running Shoe,2017-09-03,SES,272.0,241.58548071562817,30.414519284371835
+191,Nike Men's Free 5.0+ Running Shoe,2017-09-10,SES,289.0,241.58548071562817,47.414519284371835
+191,Nike Men's Free 5.0+ Running Shoe,2017-09-17,SES,223.0,241.58548071562817,18.585480715628165
+191,Nike Men's Free 5.0+ Running Shoe,2017-09-24,SES,281.0,241.58548071562817,39.414519284371835
+191,Nike Men's Free 5.0+ Running Shoe,2017-10-01,SES,232.0,241.58548071562817,9.585480715628165
+191,Nike Men's Free 5.0+ Running Shoe,2017-07-16,Moving Average,232.0,241.5,9.5
+191,Nike Men's Free 5.0+ Running Shoe,2017-07-23,Moving Average,291.0,241.5,49.5
+191,Nike Men's Free 5.0+ Running Shoe,2017-07-30,Moving Average,279.0,241.5,37.5
+191,Nike Men's Free 5.0+ Running Shoe,2017-08-06,Moving Average,233.0,241.5,8.5
+191,Nike Men's Free 5.0+ Running Shoe,2017-08-13,Moving Average,250.0,241.5,8.5
+191,Nike Men's Free 5.0+ Running Shoe,2017-08-20,Moving Average,251.0,241.5,9.5
+191,Nike Men's Free 5.0+ Running Shoe,2017-08-27,Moving Average,247.0,241.5,5.5
+191,Nike Men's Free 5.0+ Running Shoe,2017-09-03,Moving Average,272.0,241.5,30.5
+191,Nike Men's Free 5.0+ Running Shoe,2017-09-10,Moving Average,289.0,241.5,47.5
+191,Nike Men's Free 5.0+ Running Shoe,2017-09-17,Moving Average,223.0,241.5,18.5
+191,Nike Men's Free 5.0+ Running Shoe,2017-09-24,Moving Average,281.0,241.5,39.5
+191,Nike Men's Free 5.0+ Running Shoe,2017-10-01,Moving Average,232.0,241.5,9.5
+191,Nike Men's Free 5.0+ Running Shoe,2017-07-16,Croston,232.0,246.46289191793124,14.462891917931245
+191,Nike Men's Free 5.0+ Running Shoe,2017-07-23,Croston,291.0,246.46289191793124,44.537108082068755
+191,Nike Men's Free 5.0+ Running Shoe,2017-07-30,Croston,279.0,246.46289191793124,32.537108082068755
+191,Nike Men's Free 5.0+ Running Shoe,2017-08-06,Croston,233.0,246.46289191793124,13.462891917931245
+191,Nike Men's Free 5.0+ Running Shoe,2017-08-13,Croston,250.0,246.46289191793124,3.5371080820687553
+191,Nike Men's Free 5.0+ Running Shoe,2017-08-20,Croston,251.0,246.46289191793124,4.537108082068755
+191,Nike Men's Free 5.0+ Running Shoe,2017-08-27,Croston,247.0,246.46289191793124,0.5371080820687553
+191,Nike Men's Free 5.0+ Running Shoe,2017-09-03,Croston,272.0,246.46289191793124,25.537108082068755
+191,Nike Men's Free 5.0+ Running Shoe,2017-09-10,Croston,289.0,246.46289191793124,42.537108082068755
+191,Nike Men's Free 5.0+ Running Shoe,2017-09-17,Croston,223.0,246.46289191793124,23.462891917931245
+191,Nike Men's Free 5.0+ Running Shoe,2017-09-24,Croston,281.0,246.46289191793124,34.537108082068755
+191,Nike Men's Free 5.0+ Running Shoe,2017-10-01,Croston,232.0,246.46289191793124,14.462891917931245
+365,Perfect Fitness Perfect Rip Deck,2017-07-16,SES,524.0,512.1818114697778,11.818188530222187
+365,Perfect Fitness Perfect Rip Deck,2017-07-23,SES,506.0,512.1818114697778,6.181811469777813
+365,Perfect Fitness Perfect Rip Deck,2017-07-30,SES,508.0,512.1818114697778,4.181811469777813
+365,Perfect Fitness Perfect Rip Deck,2017-08-06,SES,474.0,512.1818114697778,38.18181146977781
+365,Perfect Fitness Perfect Rip Deck,2017-08-13,SES,516.0,512.1818114697778,3.818188530222187
+365,Perfect Fitness Perfect Rip Deck,2017-08-20,SES,485.0,512.1818114697778,27.181811469777813
+365,Perfect Fitness Perfect Rip Deck,2017-08-27,SES,547.0,512.1818114697778,34.81818853022219
+365,Perfect Fitness Perfect Rip Deck,2017-09-03,SES,590.0,512.1818114697778,77.81818853022219
+365,Perfect Fitness Perfect Rip Deck,2017-09-10,SES,491.0,512.1818114697778,21.181811469777813
+365,Perfect Fitness Perfect Rip Deck,2017-09-17,SES,491.0,512.1818114697778,21.181811469777813
+365,Perfect Fitness Perfect Rip Deck,2017-09-24,SES,446.0,512.1818114697778,66.18181146977781
+365,Perfect Fitness Perfect Rip Deck,2017-10-01,SES,392.0,512.1818114697778,120.18181146977781
+365,Perfect Fitness Perfect Rip Deck,2017-07-16,Moving Average,524.0,485.5,38.5
+365,Perfect Fitness Perfect Rip Deck,2017-07-23,Moving Average,506.0,485.5,20.5
+365,Perfect Fitness Perfect Rip Deck,2017-07-30,Moving Average,508.0,485.5,22.5
+365,Perfect Fitness Perfect Rip Deck,2017-08-06,Moving Average,474.0,485.5,11.5
+365,Perfect Fitness Perfect Rip Deck,2017-08-13,Moving Average,516.0,485.5,30.5
+365,Perfect Fitness Perfect Rip Deck,2017-08-20,Moving Average,485.0,485.5,0.5
+365,Perfect Fitness Perfect Rip Deck,2017-08-27,Moving Average,547.0,485.5,61.5
+365,Perfect Fitness Perfect Rip Deck,2017-09-03,Moving Average,590.0,485.5,104.5
+365,Perfect Fitness Perfect Rip Deck,2017-09-10,Moving Average,491.0,485.5,5.5
+365,Perfect Fitness Perfect Rip Deck,2017-09-17,Moving Average,491.0,485.5,5.5
+365,Perfect Fitness Perfect Rip Deck,2017-09-24,Moving Average,446.0,485.5,39.5
+365,Perfect Fitness Perfect Rip Deck,2017-10-01,Moving Average,392.0,485.5,93.5
+365,Perfect Fitness Perfect Rip Deck,2017-07-16,Croston,524.0,498.95560003147403,25.044399968525966
+365,Perfect Fitness Perfect Rip Deck,2017-07-23,Croston,506.0,498.95560003147403,7.0443999685259655
+365,Perfect Fitness Perfect Rip Deck,2017-07-30,Croston,508.0,498.95560003147403,9.044399968525966
+365,Perfect Fitness Perfect Rip Deck,2017-08-06,Croston,474.0,498.95560003147403,24.955600031474034
+365,Perfect Fitness Perfect Rip Deck,2017-08-13,Croston,516.0,498.95560003147403,17.044399968525966
+365,Perfect Fitness Perfect Rip Deck,2017-08-20,Croston,485.0,498.95560003147403,13.955600031474034
+365,Perfect Fitness Perfect Rip Deck,2017-08-27,Croston,547.0,498.95560003147403,48.044399968525966
+365,Perfect Fitness Perfect Rip Deck,2017-09-03,Croston,590.0,498.95560003147403,91.04439996852597
+365,Perfect Fitness Perfect Rip Deck,2017-09-10,Croston,491.0,498.95560003147403,7.9556000314740345
+365,Perfect Fitness Perfect Rip Deck,2017-09-17,Croston,491.0,498.95560003147403,7.9556000314740345
+365,Perfect Fitness Perfect Rip Deck,2017-09-24,Croston,446.0,498.95560003147403,52.955600031474034
+365,Perfect Fitness Perfect Rip Deck,2017-10-01,Croston,392.0,498.95560003147403,106.95560003147403
+403,Nike Men's CJ Elite 2 TD Football Cleat,2017-07-16,SES,154.0,157.94510503517358,3.945105035173583
+403,Nike Men's CJ Elite 2 TD Football Cleat,2017-07-23,SES,162.0,157.94510503517358,4.054894964826417
+403,Nike Men's CJ Elite 2 TD Football Cleat,2017-07-30,SES,147.0,157.94510503517358,10.945105035173583
+403,Nike Men's CJ Elite 2 TD Football Cleat,2017-08-06,SES,167.0,157.94510503517358,9.054894964826417
+403,Nike Men's CJ Elite 2 TD Football Cleat,2017-08-13,SES,165.0,157.94510503517358,7.054894964826417
+403,Nike Men's CJ Elite 2 TD Football Cleat,2017-08-20,SES,153.0,157.94510503517358,4.945105035173583
+403,Nike Men's CJ Elite 2 TD Football Cleat,2017-08-27,SES,156.0,157.94510503517358,1.945105035173583
+403,Nike Men's CJ Elite 2 TD Football Cleat,2017-09-03,SES,133.0,157.94510503517358,24.945105035173583
+403,Nike Men's CJ Elite 2 TD Football Cleat,2017-09-10,SES,149.0,157.94510503517358,8.945105035173583
+403,Nike Men's CJ Elite 2 TD Football Cleat,2017-09-17,SES,177.0,157.94510503517358,19.054894964826417
+403,Nike Men's CJ Elite 2 TD Football Cleat,2017-09-24,SES,145.0,157.94510503517358,12.945105035173583
+403,Nike Men's CJ Elite 2 TD Football Cleat,2017-10-01,SES,125.0,157.94510503517358,32.94510503517358
+403,Nike Men's CJ Elite 2 TD Football Cleat,2017-07-16,Moving Average,154.0,152.75,1.25
+403,Nike Men's CJ Elite 2 TD Football Cleat,2017-07-23,Moving Average,162.0,152.75,9.25
+403,Nike Men's CJ Elite 2 TD Football Cleat,2017-07-30,Moving Average,147.0,152.75,5.75
+403,Nike Men's CJ Elite 2 TD Football Cleat,2017-08-06,Moving Average,167.0,152.75,14.25
+403,Nike Men's CJ Elite 2 TD Football Cleat,2017-08-13,Moving Average,165.0,152.75,12.25
+403,Nike Men's CJ Elite 2 TD Football Cleat,2017-08-20,Moving Average,153.0,152.75,0.25
+403,Nike Men's CJ Elite 2 TD Football Cleat,2017-08-27,Moving Average,156.0,152.75,3.25
+403,Nike Men's CJ Elite 2 TD Football Cleat,2017-09-03,Moving Average,133.0,152.75,19.75
+403,Nike Men's CJ Elite 2 TD Football Cleat,2017-09-10,Moving Average,149.0,152.75,3.75
+403,Nike Men's CJ Elite 2 TD Football Cleat,2017-09-17,Moving Average,177.0,152.75,24.25
+403,Nike Men's CJ Elite 2 TD Football Cleat,2017-09-24,Moving Average,145.0,152.75,7.75
+403,Nike Men's CJ Elite 2 TD Football Cleat,2017-10-01,Moving Average,125.0,152.75,27.75
+403,Nike Men's CJ Elite 2 TD Football Cleat,2017-07-16,Croston,154.0,159.05248867715193,5.052488677151928
+403,Nike Men's CJ Elite 2 TD Football Cleat,2017-07-23,Croston,162.0,159.05248867715193,2.9475113228480723
+403,Nike Men's CJ Elite 2 TD Football Cleat,2017-07-30,Croston,147.0,159.05248867715193,12.052488677151928
+403,Nike Men's CJ Elite 2 TD Football Cleat,2017-08-06,Croston,167.0,159.05248867715193,7.947511322848072
+403,Nike Men's CJ Elite 2 TD Football Cleat,2017-08-13,Croston,165.0,159.05248867715193,5.947511322848072
+403,Nike Men's CJ Elite 2 TD Football Cleat,2017-08-20,Croston,153.0,159.05248867715193,6.052488677151928
+403,Nike Men's CJ Elite 2 TD Football Cleat,2017-08-27,Croston,156.0,159.05248867715193,3.0524886771519277
+403,Nike Men's CJ Elite 2 TD Football Cleat,2017-09-03,Croston,133.0,159.05248867715193,26.052488677151928
+403,Nike Men's CJ Elite 2 TD Football Cleat,2017-09-10,Croston,149.0,159.05248867715193,10.052488677151928
+403,Nike Men's CJ Elite 2 TD Football Cleat,2017-09-17,Croston,177.0,159.05248867715193,17.947511322848072
+403,Nike Men's CJ Elite 2 TD Football Cleat,2017-09-24,Croston,145.0,159.05248867715193,14.052488677151928
+403,Nike Men's CJ Elite 2 TD Football Cleat,2017-10-01,Croston,125.0,159.05248867715193,34.05248867715193
+502,Nike Men's Dri-FIT Victory Golf Polo,2017-07-16,SES,378.0,436.87878853202005,58.87878853202005
+502,Nike Men's Dri-FIT Victory Golf Polo,2017-07-23,SES,465.0,436.87878853202005,28.121211467979947
+502,Nike Men's Dri-FIT Victory Golf Polo,2017-07-30,SES,383.0,436.87878853202005,53.87878853202005
+502,Nike Men's Dri-FIT Victory Golf Polo,2017-08-06,SES,483.0,436.87878853202005,46.12121146797995
+502,Nike Men's Dri-FIT Victory Golf Polo,2017-08-13,SES,423.0,436.87878853202005,13.878788532020053
+502,Nike Men's Dri-FIT Victory Golf Polo,2017-08-20,SES,403.0,436.87878853202005,33.87878853202005
+502,Nike Men's Dri-FIT Victory Golf Polo,2017-08-27,SES,470.0,436.87878853202005,33.12121146797995
+502,Nike Men's Dri-FIT Victory Golf Polo,2017-09-03,SES,447.0,436.87878853202005,10.121211467979947
+502,Nike Men's Dri-FIT Victory Golf Polo,2017-09-10,SES,452.0,436.87878853202005,15.121211467979947
+502,Nike Men's Dri-FIT Victory Golf Polo,2017-09-17,SES,429.0,436.87878853202005,7.878788532020053
+502,Nike Men's Dri-FIT Victory Golf Polo,2017-09-24,SES,461.0,436.87878853202005,24.121211467979947
+502,Nike Men's Dri-FIT Victory Golf Polo,2017-10-01,SES,416.0,436.87878853202005,20.878788532020053
+502,Nike Men's Dri-FIT Victory Golf Polo,2017-07-16,Moving Average,378.0,449.0,71.0
+502,Nike Men's Dri-FIT Victory Golf Polo,2017-07-23,Moving Average,465.0,449.0,16.0
+502,Nike Men's Dri-FIT Victory Golf Polo,2017-07-30,Moving Average,383.0,449.0,66.0
+502,Nike Men's Dri-FIT Victory Golf Polo,2017-08-06,Moving Average,483.0,449.0,34.0
+502,Nike Men's Dri-FIT Victory Golf Polo,2017-08-13,Moving Average,423.0,449.0,26.0
+502,Nike Men's Dri-FIT Victory Golf Polo,2017-08-20,Moving Average,403.0,449.0,46.0
+502,Nike Men's Dri-FIT Victory Golf Polo,2017-08-27,Moving Average,470.0,449.0,21.0
+502,Nike Men's Dri-FIT Victory Golf Polo,2017-09-03,Moving Average,447.0,449.0,2.0
+502,Nike Men's Dri-FIT Victory Golf Polo,2017-09-10,Moving Average,452.0,449.0,3.0
+502,Nike Men's Dri-FIT Victory Golf Polo,2017-09-17,Moving Average,429.0,449.0,20.0
+502,Nike Men's Dri-FIT Victory Golf Polo,2017-09-24,Moving Average,461.0,449.0,12.0
+502,Nike Men's Dri-FIT Victory Golf Polo,2017-10-01,Moving Average,416.0,449.0,33.0
+502,Nike Men's Dri-FIT Victory Golf Polo,2017-07-16,Croston,378.0,434.9603599653318,56.960359965331804
+502,Nike Men's Dri-FIT Victory Golf Polo,2017-07-23,Croston,465.0,434.9603599653318,30.039640034668196
+502,Nike Men's Dri-FIT Victory Golf Polo,2017-07-30,Croston,383.0,434.9603599653318,51.960359965331804
+502,Nike Men's Dri-FIT Victory Golf Polo,2017-08-06,Croston,483.0,434.9603599653318,48.039640034668196
+502,Nike Men's Dri-FIT Victory Golf Polo,2017-08-13,Croston,423.0,434.9603599653318,11.960359965331804
+502,Nike Men's Dri-FIT Victory Golf Polo,2017-08-20,Croston,403.0,434.9603599653318,31.960359965331804
+502,Nike Men's Dri-FIT Victory Golf Polo,2017-08-27,Croston,470.0,434.9603599653318,35.039640034668196
+502,Nike Men's Dri-FIT Victory Golf Polo,2017-09-03,Croston,447.0,434.9603599653318,12.039640034668196
+502,Nike Men's Dri-FIT Victory Golf Polo,2017-09-10,Croston,452.0,434.9603599653318,17.039640034668196
+502,Nike Men's Dri-FIT Victory Golf Polo,2017-09-17,Croston,429.0,434.9603599653318,5.960359965331804
+502,Nike Men's Dri-FIT Victory Golf Polo,2017-09-24,Croston,461.0,434.9603599653318,26.039640034668196
+502,Nike Men's Dri-FIT Victory Golf Polo,2017-10-01,Croston,416.0,434.9603599653318,18.960359965331804
+565,adidas Youth Germany Black/Red Away Match Soc,2017-07-16,SES,0.0,4.541490997411607,4.541490997411607
+565,adidas Youth Germany Black/Red Away Match Soc,2017-07-23,SES,0.0,4.541490997411607,4.541490997411607
+565,adidas Youth Germany Black/Red Away Match Soc,2017-07-30,SES,0.0,4.541490997411607,4.541490997411607
+565,adidas Youth Germany Black/Red Away Match Soc,2017-08-06,SES,0.0,4.541490997411607,4.541490997411607
+565,adidas Youth Germany Black/Red Away Match Soc,2017-08-13,SES,0.0,4.541490997411607,4.541490997411607
+565,adidas Youth Germany Black/Red Away Match Soc,2017-08-20,SES,0.0,4.541490997411607,4.541490997411607
+565,adidas Youth Germany Black/Red Away Match Soc,2017-08-27,SES,0.0,4.541490997411607,4.541490997411607
+565,adidas Youth Germany Black/Red Away Match Soc,2017-09-03,SES,0.0,4.541490997411607,4.541490997411607
+565,adidas Youth Germany Black/Red Away Match Soc,2017-09-10,SES,0.0,4.541490997411607,4.541490997411607
+565,adidas Youth Germany Black/Red Away Match Soc,2017-09-17,SES,0.0,4.541490997411607,4.541490997411607
+565,adidas Youth Germany Black/Red Away Match Soc,2017-09-24,SES,0.0,4.541490997411607,4.541490997411607
+565,adidas Youth Germany Black/Red Away Match Soc,2017-10-01,SES,0.0,4.541490997411607,4.541490997411607
+565,adidas Youth Germany Black/Red Away Match Soc,2017-07-16,Moving Average,0.0,0.0,0.0
+565,adidas Youth Germany Black/Red Away Match Soc,2017-07-23,Moving Average,0.0,0.0,0.0
+565,adidas Youth Germany Black/Red Away Match Soc,2017-07-30,Moving Average,0.0,0.0,0.0
+565,adidas Youth Germany Black/Red Away Match Soc,2017-08-06,Moving Average,0.0,0.0,0.0
+565,adidas Youth Germany Black/Red Away Match Soc,2017-08-13,Moving Average,0.0,0.0,0.0
+565,adidas Youth Germany Black/Red Away Match Soc,2017-08-20,Moving Average,0.0,0.0,0.0
+565,adidas Youth Germany Black/Red Away Match Soc,2017-08-27,Moving Average,0.0,0.0,0.0
+565,adidas Youth Germany Black/Red Away Match Soc,2017-09-03,Moving Average,0.0,0.0,0.0
+565,adidas Youth Germany Black/Red Away Match Soc,2017-09-10,Moving Average,0.0,0.0,0.0
+565,adidas Youth Germany Black/Red Away Match Soc,2017-09-17,Moving Average,0.0,0.0,0.0
+565,adidas Youth Germany Black/Red Away Match Soc,2017-09-24,Moving Average,0.0,0.0,0.0
+565,adidas Youth Germany Black/Red Away Match Soc,2017-10-01,Moving Average,0.0,0.0,0.0
+565,adidas Youth Germany Black/Red Away Match Soc,2017-07-16,Croston,0.0,8.750369049145805,8.750369049145805
+565,adidas Youth Germany Black/Red Away Match Soc,2017-07-23,Croston,0.0,8.750369049145805,8.750369049145805
+565,adidas Youth Germany Black/Red Away Match Soc,2017-07-30,Croston,0.0,8.750369049145805,8.750369049145805
+565,adidas Youth Germany Black/Red Away Match Soc,2017-08-06,Croston,0.0,8.750369049145805,8.750369049145805
+565,adidas Youth Germany Black/Red Away Match Soc,2017-08-13,Croston,0.0,8.750369049145805,8.750369049145805
+565,adidas Youth Germany Black/Red Away Match Soc,2017-08-20,Croston,0.0,8.750369049145805,8.750369049145805
+565,adidas Youth Germany Black/Red Away Match Soc,2017-08-27,Croston,0.0,8.750369049145805,8.750369049145805
+565,adidas Youth Germany Black/Red Away Match Soc,2017-09-03,Croston,0.0,8.750369049145805,8.750369049145805
+565,adidas Youth Germany Black/Red Away Match Soc,2017-09-10,Croston,0.0,8.750369049145805,8.750369049145805
+565,adidas Youth Germany Black/Red Away Match Soc,2017-09-17,Croston,0.0,8.750369049145805,8.750369049145805
+565,adidas Youth Germany Black/Red Away Match Soc,2017-09-24,Croston,0.0,8.750369049145805,8.750369049145805
+565,adidas Youth Germany Black/Red Away Match Soc,2017-10-01,Croston,0.0,8.750369049145805,8.750369049145805
+627,Under Armour Girls' Toddler Spine Surge Runni,2017-07-16,SES,195.0,220.15909495469677,25.15909495469677
+627,Under Armour Girls' Toddler Spine Surge Runni,2017-07-23,SES,263.0,220.15909495469677,42.84090504530323
+627,Under Armour Girls' Toddler Spine Surge Runni,2017-07-30,SES,249.0,220.15909495469677,28.84090504530323
+627,Under Armour Girls' Toddler Spine Surge Runni,2017-08-06,SES,224.0,220.15909495469677,3.8409050453032307
+627,Under Armour Girls' Toddler Spine Surge Runni,2017-08-13,SES,200.0,220.15909495469677,20.15909495469677
+627,Under Armour Girls' Toddler Spine Surge Runni,2017-08-20,SES,228.0,220.15909495469677,7.840905045303231
+627,Under Armour Girls' Toddler Spine Surge Runni,2017-08-27,SES,188.0,220.15909495469677,32.15909495469677
+627,Under Armour Girls' Toddler Spine Surge Runni,2017-09-03,SES,239.0,220.15909495469677,18.84090504530323
+627,Under Armour Girls' Toddler Spine Surge Runni,2017-09-10,SES,233.0,220.15909495469677,12.84090504530323
+627,Under Armour Girls' Toddler Spine Surge Runni,2017-09-17,SES,229.0,220.15909495469677,8.84090504530323
+627,Under Armour Girls' Toddler Spine Surge Runni,2017-09-24,SES,226.0,220.15909495469677,5.840905045303231
+627,Under Armour Girls' Toddler Spine Surge Runni,2017-10-01,SES,175.0,220.15909495469677,45.15909495469677
+627,Under Armour Girls' Toddler Spine Surge Runni,2017-07-16,Moving Average,195.0,223.25,28.25
+627,Under Armour Girls' Toddler Spine Surge Runni,2017-07-23,Moving Average,263.0,223.25,39.75
+627,Under Armour Girls' Toddler Spine Surge Runni,2017-07-30,Moving Average,249.0,223.25,25.75
+627,Under Armour Girls' Toddler Spine Surge Runni,2017-08-06,Moving Average,224.0,223.25,0.75
+627,Under Armour Girls' Toddler Spine Surge Runni,2017-08-13,Moving Average,200.0,223.25,23.25
+627,Under Armour Girls' Toddler Spine Surge Runni,2017-08-20,Moving Average,228.0,223.25,4.75
+627,Under Armour Girls' Toddler Spine Surge Runni,2017-08-27,Moving Average,188.0,223.25,35.25
+627,Under Armour Girls' Toddler Spine Surge Runni,2017-09-03,Moving Average,239.0,223.25,15.75
+627,Under Armour Girls' Toddler Spine Surge Runni,2017-09-10,Moving Average,233.0,223.25,9.75
+627,Under Armour Girls' Toddler Spine Surge Runni,2017-09-17,Moving Average,229.0,223.25,5.75
+627,Under Armour Girls' Toddler Spine Surge Runni,2017-09-24,Moving Average,226.0,223.25,2.75
+627,Under Armour Girls' Toddler Spine Surge Runni,2017-10-01,Moving Average,175.0,223.25,48.25
+627,Under Armour Girls' Toddler Spine Surge Runni,2017-07-16,Croston,195.0,224.3699468062888,29.369946806288795
+627,Under Armour Girls' Toddler Spine Surge Runni,2017-07-23,Croston,263.0,224.3699468062888,38.630053193711205
+627,Under Armour Girls' Toddler Spine Surge Runni,2017-07-30,Croston,249.0,224.3699468062888,24.630053193711205
+627,Under Armour Girls' Toddler Spine Surge Runni,2017-08-06,Croston,224.0,224.3699468062888,0.3699468062887945
+627,Under Armour Girls' Toddler Spine Surge Runni,2017-08-13,Croston,200.0,224.3699468062888,24.369946806288795
+627,Under Armour Girls' Toddler Spine Surge Runni,2017-08-20,Croston,228.0,224.3699468062888,3.6300531937112055
+627,Under Armour Girls' Toddler Spine Surge Runni,2017-08-27,Croston,188.0,224.3699468062888,36.369946806288795
+627,Under Armour Girls' Toddler Spine Surge Runni,2017-09-03,Croston,239.0,224.3699468062888,14.630053193711205
+627,Under Armour Girls' Toddler Spine Surge Runni,2017-09-10,Croston,233.0,224.3699468062888,8.630053193711205
+627,Under Armour Girls' Toddler Spine Surge Runni,2017-09-17,Croston,229.0,224.3699468062888,4.6300531937112055
+627,Under Armour Girls' Toddler Spine Surge Runni,2017-09-24,Croston,226.0,224.3699468062888,1.6300531937112055
+627,Under Armour Girls' Toddler Spine Surge Runni,2017-10-01,Croston,175.0,224.3699468062888,49.369946806288795
+642,Columbia Men's PFG Anchor Tough T-Shirt,2017-07-16,SES,0.0,3.2429211627760086,3.2429211627760086
+642,Columbia Men's PFG Anchor Tough T-Shirt,2017-07-23,SES,0.0,3.2429211627760086,3.2429211627760086
+642,Columbia Men's PFG Anchor Tough T-Shirt,2017-07-30,SES,0.0,3.2429211627760086,3.2429211627760086
+642,Columbia Men's PFG Anchor Tough T-Shirt,2017-08-06,SES,0.0,3.2429211627760086,3.2429211627760086
+642,Columbia Men's PFG Anchor Tough T-Shirt,2017-08-13,SES,0.0,3.2429211627760086,3.2429211627760086
+642,Columbia Men's PFG Anchor Tough T-Shirt,2017-08-20,SES,0.0,3.2429211627760086,3.2429211627760086
+642,Columbia Men's PFG Anchor Tough T-Shirt,2017-08-27,SES,0.0,3.2429211627760086,3.2429211627760086
+642,Columbia Men's PFG Anchor Tough T-Shirt,2017-09-03,SES,0.0,3.2429211627760086,3.2429211627760086
+642,Columbia Men's PFG Anchor Tough T-Shirt,2017-09-10,SES,0.0,3.2429211627760086,3.2429211627760086
+642,Columbia Men's PFG Anchor Tough T-Shirt,2017-09-17,SES,0.0,3.2429211627760086,3.2429211627760086
+642,Columbia Men's PFG Anchor Tough T-Shirt,2017-09-24,SES,0.0,3.2429211627760086,3.2429211627760086
+642,Columbia Men's PFG Anchor Tough T-Shirt,2017-10-01,SES,0.0,3.2429211627760086,3.2429211627760086
+642,Columbia Men's PFG Anchor Tough T-Shirt,2017-07-16,Moving Average,0.0,0.0,0.0
+642,Columbia Men's PFG Anchor Tough T-Shirt,2017-07-23,Moving Average,0.0,0.0,0.0
+642,Columbia Men's PFG Anchor Tough T-Shirt,2017-07-30,Moving Average,0.0,0.0,0.0
+642,Columbia Men's PFG Anchor Tough T-Shirt,2017-08-06,Moving Average,0.0,0.0,0.0
+642,Columbia Men's PFG Anchor Tough T-Shirt,2017-08-13,Moving Average,0.0,0.0,0.0
+642,Columbia Men's PFG Anchor Tough T-Shirt,2017-08-20,Moving Average,0.0,0.0,0.0
+642,Columbia Men's PFG Anchor Tough T-Shirt,2017-08-27,Moving Average,0.0,0.0,0.0
+642,Columbia Men's PFG Anchor Tough T-Shirt,2017-09-03,Moving Average,0.0,0.0,0.0
+642,Columbia Men's PFG Anchor Tough T-Shirt,2017-09-10,Moving Average,0.0,0.0,0.0
+642,Columbia Men's PFG Anchor Tough T-Shirt,2017-09-17,Moving Average,0.0,0.0,0.0
+642,Columbia Men's PFG Anchor Tough T-Shirt,2017-09-24,Moving Average,0.0,0.0,0.0
+642,Columbia Men's PFG Anchor Tough T-Shirt,2017-10-01,Moving Average,0.0,0.0,0.0
+642,Columbia Men's PFG Anchor Tough T-Shirt,2017-07-16,Croston,0.0,8.446091892804247,8.446091892804247
+642,Columbia Men's PFG Anchor Tough T-Shirt,2017-07-23,Croston,0.0,8.446091892804247,8.446091892804247
+642,Columbia Men's PFG Anchor Tough T-Shirt,2017-07-30,Croston,0.0,8.446091892804247,8.446091892804247
+642,Columbia Men's PFG Anchor Tough T-Shirt,2017-08-06,Croston,0.0,8.446091892804247,8.446091892804247
+642,Columbia Men's PFG Anchor Tough T-Shirt,2017-08-13,Croston,0.0,8.446091892804247,8.446091892804247
+642,Columbia Men's PFG Anchor Tough T-Shirt,2017-08-20,Croston,0.0,8.446091892804247,8.446091892804247
+642,Columbia Men's PFG Anchor Tough T-Shirt,2017-08-27,Croston,0.0,8.446091892804247,8.446091892804247
+642,Columbia Men's PFG Anchor Tough T-Shirt,2017-09-03,Croston,0.0,8.446091892804247,8.446091892804247
+642,Columbia Men's PFG Anchor Tough T-Shirt,2017-09-10,Croston,0.0,8.446091892804247,8.446091892804247
+642,Columbia Men's PFG Anchor Tough T-Shirt,2017-09-17,Croston,0.0,8.446091892804247,8.446091892804247
+642,Columbia Men's PFG Anchor Tough T-Shirt,2017-09-24,Croston,0.0,8.446091892804247,8.446091892804247
+642,Columbia Men's PFG Anchor Tough T-Shirt,2017-10-01,Croston,0.0,8.446091892804247,8.446091892804247
+728,LIJA Women's Eyelet Sleeveless Golf Polo,2017-07-16,SES,0.0,3.3374562838917403,3.3374562838917403
+728,LIJA Women's Eyelet Sleeveless Golf Polo,2017-07-23,SES,0.0,3.3374562838917403,3.3374562838917403
+728,LIJA Women's Eyelet Sleeveless Golf Polo,2017-07-30,SES,0.0,3.3374562838917403,3.3374562838917403
+728,LIJA Women's Eyelet Sleeveless Golf Polo,2017-08-06,SES,0.0,3.3374562838917403,3.3374562838917403
+728,LIJA Women's Eyelet Sleeveless Golf Polo,2017-08-13,SES,0.0,3.3374562838917403,3.3374562838917403
+728,LIJA Women's Eyelet Sleeveless Golf Polo,2017-08-20,SES,0.0,3.3374562838917403,3.3374562838917403
+728,LIJA Women's Eyelet Sleeveless Golf Polo,2017-08-27,SES,0.0,3.3374562838917403,3.3374562838917403
+728,LIJA Women's Eyelet Sleeveless Golf Polo,2017-09-03,SES,0.0,3.3374562838917403,3.3374562838917403
+728,LIJA Women's Eyelet Sleeveless Golf Polo,2017-09-10,SES,0.0,3.3374562838917403,3.3374562838917403
+728,LIJA Women's Eyelet Sleeveless Golf Polo,2017-09-17,SES,0.0,3.3374562838917403,3.3374562838917403
+728,LIJA Women's Eyelet Sleeveless Golf Polo,2017-09-24,SES,0.0,3.3374562838917403,3.3374562838917403
+728,LIJA Women's Eyelet Sleeveless Golf Polo,2017-10-01,SES,0.0,3.3374562838917403,3.3374562838917403
+728,LIJA Women's Eyelet Sleeveless Golf Polo,2017-07-16,Moving Average,0.0,0.0,0.0
+728,LIJA Women's Eyelet Sleeveless Golf Polo,2017-07-23,Moving Average,0.0,0.0,0.0
+728,LIJA Women's Eyelet Sleeveless Golf Polo,2017-07-30,Moving Average,0.0,0.0,0.0
+728,LIJA Women's Eyelet Sleeveless Golf Polo,2017-08-06,Moving Average,0.0,0.0,0.0
+728,LIJA Women's Eyelet Sleeveless Golf Polo,2017-08-13,Moving Average,0.0,0.0,0.0
+728,LIJA Women's Eyelet Sleeveless Golf Polo,2017-08-20,Moving Average,0.0,0.0,0.0
+728,LIJA Women's Eyelet Sleeveless Golf Polo,2017-08-27,Moving Average,0.0,0.0,0.0
+728,LIJA Women's Eyelet Sleeveless Golf Polo,2017-09-03,Moving Average,0.0,0.0,0.0
+728,LIJA Women's Eyelet Sleeveless Golf Polo,2017-09-10,Moving Average,0.0,0.0,0.0
+728,LIJA Women's Eyelet Sleeveless Golf Polo,2017-09-17,Moving Average,0.0,0.0,0.0
+728,LIJA Women's Eyelet Sleeveless Golf Polo,2017-09-24,Moving Average,0.0,0.0,0.0
+728,LIJA Women's Eyelet Sleeveless Golf Polo,2017-10-01,Moving Average,0.0,0.0,0.0
+728,LIJA Women's Eyelet Sleeveless Golf Polo,2017-07-16,Croston,0.0,7.022167347729316,7.022167347729316
+728,LIJA Women's Eyelet Sleeveless Golf Polo,2017-07-23,Croston,0.0,7.022167347729316,7.022167347729316
+728,LIJA Women's Eyelet Sleeveless Golf Polo,2017-07-30,Croston,0.0,7.022167347729316,7.022167347729316
+728,LIJA Women's Eyelet Sleeveless Golf Polo,2017-08-06,Croston,0.0,7.022167347729316,7.022167347729316
+728,LIJA Women's Eyelet Sleeveless Golf Polo,2017-08-13,Croston,0.0,7.022167347729316,7.022167347729316
+728,LIJA Women's Eyelet Sleeveless Golf Polo,2017-08-20,Croston,0.0,7.022167347729316,7.022167347729316
+728,LIJA Women's Eyelet Sleeveless Golf Polo,2017-08-27,Croston,0.0,7.022167347729316,7.022167347729316
+728,LIJA Women's Eyelet Sleeveless Golf Polo,2017-09-03,Croston,0.0,7.022167347729316,7.022167347729316
+728,LIJA Women's Eyelet Sleeveless Golf Polo,2017-09-10,Croston,0.0,7.022167347729316,7.022167347729316
+728,LIJA Women's Eyelet Sleeveless Golf Polo,2017-09-17,Croston,0.0,7.022167347729316,7.022167347729316
+728,LIJA Women's Eyelet Sleeveless Golf Polo,2017-09-24,Croston,0.0,7.022167347729316,7.022167347729316
+728,LIJA Women's Eyelet Sleeveless Golf Polo,2017-10-01,Croston,0.0,7.022167347729316,7.022167347729316
+804,Glove It Women's Imperial Golf Glove,2017-07-16,SES,0.0,1.6684323108117485,1.6684323108117485
+804,Glove It Women's Imperial Golf Glove,2017-07-23,SES,0.0,1.6684323108117485,1.6684323108117485
+804,Glove It Women's Imperial Golf Glove,2017-07-30,SES,0.0,1.6684323108117485,1.6684323108117485
+804,Glove It Women's Imperial Golf Glove,2017-08-06,SES,0.0,1.6684323108117485,1.6684323108117485
+804,Glove It Women's Imperial Golf Glove,2017-08-13,SES,0.0,1.6684323108117485,1.6684323108117485
+804,Glove It Women's Imperial Golf Glove,2017-08-20,SES,0.0,1.6684323108117485,1.6684323108117485
+804,Glove It Women's Imperial Golf Glove,2017-08-27,SES,0.0,1.6684323108117485,1.6684323108117485
+804,Glove It Women's Imperial Golf Glove,2017-09-03,SES,0.0,1.6684323108117485,1.6684323108117485
+804,Glove It Women's Imperial Golf Glove,2017-09-10,SES,0.0,1.6684323108117485,1.6684323108117485
+804,Glove It Women's Imperial Golf Glove,2017-09-17,SES,0.0,1.6684323108117485,1.6684323108117485
+804,Glove It Women's Imperial Golf Glove,2017-09-24,SES,0.0,1.6684323108117485,1.6684323108117485
+804,Glove It Women's Imperial Golf Glove,2017-10-01,SES,0.0,1.6684323108117485,1.6684323108117485
+804,Glove It Women's Imperial Golf Glove,2017-07-16,Moving Average,0.0,0.0,0.0
+804,Glove It Women's Imperial Golf Glove,2017-07-23,Moving Average,0.0,0.0,0.0
+804,Glove It Women's Imperial Golf Glove,2017-07-30,Moving Average,0.0,0.0,0.0
+804,Glove It Women's Imperial Golf Glove,2017-08-06,Moving Average,0.0,0.0,0.0
+804,Glove It Women's Imperial Golf Glove,2017-08-13,Moving Average,0.0,0.0,0.0
+804,Glove It Women's Imperial Golf Glove,2017-08-20,Moving Average,0.0,0.0,0.0
+804,Glove It Women's Imperial Golf Glove,2017-08-27,Moving Average,0.0,0.0,0.0
+804,Glove It Women's Imperial Golf Glove,2017-09-03,Moving Average,0.0,0.0,0.0
+804,Glove It Women's Imperial Golf Glove,2017-09-10,Moving Average,0.0,0.0,0.0
+804,Glove It Women's Imperial Golf Glove,2017-09-17,Moving Average,0.0,0.0,0.0
+804,Glove It Women's Imperial Golf Glove,2017-09-24,Moving Average,0.0,0.0,0.0
+804,Glove It Women's Imperial Golf Glove,2017-10-01,Moving Average,0.0,0.0,0.0
+804,Glove It Women's Imperial Golf Glove,2017-07-16,Croston,0.0,6.950053665352642,6.950053665352642
+804,Glove It Women's Imperial Golf Glove,2017-07-23,Croston,0.0,6.950053665352642,6.950053665352642
+804,Glove It Women's Imperial Golf Glove,2017-07-30,Croston,0.0,6.950053665352642,6.950053665352642
+804,Glove It Women's Imperial Golf Glove,2017-08-06,Croston,0.0,6.950053665352642,6.950053665352642
+804,Glove It Women's Imperial Golf Glove,2017-08-13,Croston,0.0,6.950053665352642,6.950053665352642
+804,Glove It Women's Imperial Golf Glove,2017-08-20,Croston,0.0,6.950053665352642,6.950053665352642
+804,Glove It Women's Imperial Golf Glove,2017-08-27,Croston,0.0,6.950053665352642,6.950053665352642
+804,Glove It Women's Imperial Golf Glove,2017-09-03,Croston,0.0,6.950053665352642,6.950053665352642
+804,Glove It Women's Imperial Golf Glove,2017-09-10,Croston,0.0,6.950053665352642,6.950053665352642
+804,Glove It Women's Imperial Golf Glove,2017-09-17,Croston,0.0,6.950053665352642,6.950053665352642
+804,Glove It Women's Imperial Golf Glove,2017-09-24,Croston,0.0,6.950053665352642,6.950053665352642
+804,Glove It Women's Imperial Golf Glove,2017-10-01,Croston,0.0,6.950053665352642,6.950053665352642
+835,Bridgestone e6 Straight Distance NFL Carolina,2017-07-16,SES,0.0,1.189376870080103,1.189376870080103
+835,Bridgestone e6 Straight Distance NFL Carolina,2017-07-23,SES,0.0,1.189376870080103,1.189376870080103
+835,Bridgestone e6 Straight Distance NFL Carolina,2017-07-30,SES,0.0,1.189376870080103,1.189376870080103
+835,Bridgestone e6 Straight Distance NFL Carolina,2017-08-06,SES,0.0,1.189376870080103,1.189376870080103
+835,Bridgestone e6 Straight Distance NFL Carolina,2017-08-13,SES,0.0,1.189376870080103,1.189376870080103
+835,Bridgestone e6 Straight Distance NFL Carolina,2017-08-20,SES,0.0,1.189376870080103,1.189376870080103
+835,Bridgestone e6 Straight Distance NFL Carolina,2017-08-27,SES,0.0,1.189376870080103,1.189376870080103
+835,Bridgestone e6 Straight Distance NFL Carolina,2017-09-03,SES,0.0,1.189376870080103,1.189376870080103
+835,Bridgestone e6 Straight Distance NFL Carolina,2017-09-10,SES,0.0,1.189376870080103,1.189376870080103
+835,Bridgestone e6 Straight Distance NFL Carolina,2017-09-17,SES,0.0,1.189376870080103,1.189376870080103
+835,Bridgestone e6 Straight Distance NFL Carolina,2017-09-24,SES,0.0,1.189376870080103,1.189376870080103
+835,Bridgestone e6 Straight Distance NFL Carolina,2017-10-01,SES,0.0,1.189376870080103,1.189376870080103
+835,Bridgestone e6 Straight Distance NFL Carolina,2017-07-16,Moving Average,0.0,0.0,0.0
+835,Bridgestone e6 Straight Distance NFL Carolina,2017-07-23,Moving Average,0.0,0.0,0.0
+835,Bridgestone e6 Straight Distance NFL Carolina,2017-07-30,Moving Average,0.0,0.0,0.0
+835,Bridgestone e6 Straight Distance NFL Carolina,2017-08-06,Moving Average,0.0,0.0,0.0
+835,Bridgestone e6 Straight Distance NFL Carolina,2017-08-13,Moving Average,0.0,0.0,0.0
+835,Bridgestone e6 Straight Distance NFL Carolina,2017-08-20,Moving Average,0.0,0.0,0.0
+835,Bridgestone e6 Straight Distance NFL Carolina,2017-08-27,Moving Average,0.0,0.0,0.0
+835,Bridgestone e6 Straight Distance NFL Carolina,2017-09-03,Moving Average,0.0,0.0,0.0
+835,Bridgestone e6 Straight Distance NFL Carolina,2017-09-10,Moving Average,0.0,0.0,0.0
+835,Bridgestone e6 Straight Distance NFL Carolina,2017-09-17,Moving Average,0.0,0.0,0.0
+835,Bridgestone e6 Straight Distance NFL Carolina,2017-09-24,Moving Average,0.0,0.0,0.0
+835,Bridgestone e6 Straight Distance NFL Carolina,2017-10-01,Moving Average,0.0,0.0,0.0
+835,Bridgestone e6 Straight Distance NFL Carolina,2017-07-16,Croston,0.0,5.329789404858564,5.329789404858564
+835,Bridgestone e6 Straight Distance NFL Carolina,2017-07-23,Croston,0.0,5.329789404858564,5.329789404858564
+835,Bridgestone e6 Straight Distance NFL Carolina,2017-07-30,Croston,0.0,5.329789404858564,5.329789404858564
+835,Bridgestone e6 Straight Distance NFL Carolina,2017-08-06,Croston,0.0,5.329789404858564,5.329789404858564
+835,Bridgestone e6 Straight Distance NFL Carolina,2017-08-13,Croston,0.0,5.329789404858564,5.329789404858564
+835,Bridgestone e6 Straight Distance NFL Carolina,2017-08-20,Croston,0.0,5.329789404858564,5.329789404858564
+835,Bridgestone e6 Straight Distance NFL Carolina,2017-08-27,Croston,0.0,5.329789404858564,5.329789404858564
+835,Bridgestone e6 Straight Distance NFL Carolina,2017-09-03,Croston,0.0,5.329789404858564,5.329789404858564
+835,Bridgestone e6 Straight Distance NFL Carolina,2017-09-10,Croston,0.0,5.329789404858564,5.329789404858564
+835,Bridgestone e6 Straight Distance NFL Carolina,2017-09-17,Croston,0.0,5.329789404858564,5.329789404858564
+835,Bridgestone e6 Straight Distance NFL Carolina,2017-09-24,Croston,0.0,5.329789404858564,5.329789404858564
+835,Bridgestone e6 Straight Distance NFL Carolina,2017-10-01,Croston,0.0,5.329789404858564,5.329789404858564
+885,Team Golf St. Louis Cardinals Putter Grip,2017-07-16,SES,0.0,0.9274963750444684,0.9274963750444684
+885,Team Golf St. Louis Cardinals Putter Grip,2017-07-23,SES,0.0,0.9274963750444684,0.9274963750444684
+885,Team Golf St. Louis Cardinals Putter Grip,2017-07-30,SES,0.0,0.9274963750444684,0.9274963750444684
+885,Team Golf St. Louis Cardinals Putter Grip,2017-08-06,SES,0.0,0.9274963750444684,0.9274963750444684
+885,Team Golf St. Louis Cardinals Putter Grip,2017-08-13,SES,0.0,0.9274963750444684,0.9274963750444684
+885,Team Golf St. Louis Cardinals Putter Grip,2017-08-20,SES,0.0,0.9274963750444684,0.9274963750444684
+885,Team Golf St. Louis Cardinals Putter Grip,2017-08-27,SES,0.0,0.9274963750444684,0.9274963750444684
+885,Team Golf St. Louis Cardinals Putter Grip,2017-09-03,SES,0.0,0.9274963750444684,0.9274963750444684
+885,Team Golf St. Louis Cardinals Putter Grip,2017-09-10,SES,0.0,0.9274963750444684,0.9274963750444684
+885,Team Golf St. Louis Cardinals Putter Grip,2017-09-17,SES,0.0,0.9274963750444684,0.9274963750444684
+885,Team Golf St. Louis Cardinals Putter Grip,2017-09-24,SES,0.0,0.9274963750444684,0.9274963750444684
+885,Team Golf St. Louis Cardinals Putter Grip,2017-10-01,SES,0.0,0.9274963750444684,0.9274963750444684
+885,Team Golf St. Louis Cardinals Putter Grip,2017-07-16,Moving Average,0.0,0.0,0.0
+885,Team Golf St. Louis Cardinals Putter Grip,2017-07-23,Moving Average,0.0,0.0,0.0
+885,Team Golf St. Louis Cardinals Putter Grip,2017-07-30,Moving Average,0.0,0.0,0.0
+885,Team Golf St. Louis Cardinals Putter Grip,2017-08-06,Moving Average,0.0,0.0,0.0
+885,Team Golf St. Louis Cardinals Putter Grip,2017-08-13,Moving Average,0.0,0.0,0.0
+885,Team Golf St. Louis Cardinals Putter Grip,2017-08-20,Moving Average,0.0,0.0,0.0
+885,Team Golf St. Louis Cardinals Putter Grip,2017-08-27,Moving Average,0.0,0.0,0.0
+885,Team Golf St. Louis Cardinals Putter Grip,2017-09-03,Moving Average,0.0,0.0,0.0
+885,Team Golf St. Louis Cardinals Putter Grip,2017-09-10,Moving Average,0.0,0.0,0.0
+885,Team Golf St. Louis Cardinals Putter Grip,2017-09-17,Moving Average,0.0,0.0,0.0
+885,Team Golf St. Louis Cardinals Putter Grip,2017-09-24,Moving Average,0.0,0.0,0.0
+885,Team Golf St. Louis Cardinals Putter Grip,2017-10-01,Moving Average,0.0,0.0,0.0
+885,Team Golf St. Louis Cardinals Putter Grip,2017-07-16,Croston,0.0,6.508134048545187,6.508134048545187
+885,Team Golf St. Louis Cardinals Putter Grip,2017-07-23,Croston,0.0,6.508134048545187,6.508134048545187
+885,Team Golf St. Louis Cardinals Putter Grip,2017-07-30,Croston,0.0,6.508134048545187,6.508134048545187
+885,Team Golf St. Louis Cardinals Putter Grip,2017-08-06,Croston,0.0,6.508134048545187,6.508134048545187
+885,Team Golf St. Louis Cardinals Putter Grip,2017-08-13,Croston,0.0,6.508134048545187,6.508134048545187
+885,Team Golf St. Louis Cardinals Putter Grip,2017-08-20,Croston,0.0,6.508134048545187,6.508134048545187
+885,Team Golf St. Louis Cardinals Putter Grip,2017-08-27,Croston,0.0,6.508134048545187,6.508134048545187
+885,Team Golf St. Louis Cardinals Putter Grip,2017-09-03,Croston,0.0,6.508134048545187,6.508134048545187
+885,Team Golf St. Louis Cardinals Putter Grip,2017-09-10,Croston,0.0,6.508134048545187,6.508134048545187
+885,Team Golf St. Louis Cardinals Putter Grip,2017-09-17,Croston,0.0,6.508134048545187,6.508134048545187
+885,Team Golf St. Louis Cardinals Putter Grip,2017-09-24,Croston,0.0,6.508134048545187,6.508134048545187
+885,Team Golf St. Louis Cardinals Putter Grip,2017-10-01,Croston,0.0,6.508134048545187,6.508134048545187
+917,Glove It Women's Mod Oval 3-Zip Carry All Gol,2017-07-16,SES,0.0,1.6938710593686157,1.6938710593686157
+917,Glove It Women's Mod Oval 3-Zip Carry All Gol,2017-07-23,SES,0.0,1.6938710593686157,1.6938710593686157
+917,Glove It Women's Mod Oval 3-Zip Carry All Gol,2017-07-30,SES,0.0,1.6938710593686157,1.6938710593686157
+917,Glove It Women's Mod Oval 3-Zip Carry All Gol,2017-08-06,SES,0.0,1.6938710593686157,1.6938710593686157
+917,Glove It Women's Mod Oval 3-Zip Carry All Gol,2017-08-13,SES,0.0,1.6938710593686157,1.6938710593686157
+917,Glove It Women's Mod Oval 3-Zip Carry All Gol,2017-08-20,SES,0.0,1.6938710593686157,1.6938710593686157
+917,Glove It Women's Mod Oval 3-Zip Carry All Gol,2017-08-27,SES,0.0,1.6938710593686157,1.6938710593686157
+917,Glove It Women's Mod Oval 3-Zip Carry All Gol,2017-09-03,SES,0.0,1.6938710593686157,1.6938710593686157
+917,Glove It Women's Mod Oval 3-Zip Carry All Gol,2017-09-10,SES,0.0,1.6938710593686157,1.6938710593686157
+917,Glove It Women's Mod Oval 3-Zip Carry All Gol,2017-09-17,SES,0.0,1.6938710593686157,1.6938710593686157
+917,Glove It Women's Mod Oval 3-Zip Carry All Gol,2017-09-24,SES,0.0,1.6938710593686157,1.6938710593686157
+917,Glove It Women's Mod Oval 3-Zip Carry All Gol,2017-10-01,SES,0.0,1.6938710593686157,1.6938710593686157
+917,Glove It Women's Mod Oval 3-Zip Carry All Gol,2017-07-16,Moving Average,0.0,0.0,0.0
+917,Glove It Women's Mod Oval 3-Zip Carry All Gol,2017-07-23,Moving Average,0.0,0.0,0.0
+917,Glove It Women's Mod Oval 3-Zip Carry All Gol,2017-07-30,Moving Average,0.0,0.0,0.0
+917,Glove It Women's Mod Oval 3-Zip Carry All Gol,2017-08-06,Moving Average,0.0,0.0,0.0
+917,Glove It Women's Mod Oval 3-Zip Carry All Gol,2017-08-13,Moving Average,0.0,0.0,0.0
+917,Glove It Women's Mod Oval 3-Zip Carry All Gol,2017-08-20,Moving Average,0.0,0.0,0.0
+917,Glove It Women's Mod Oval 3-Zip Carry All Gol,2017-08-27,Moving Average,0.0,0.0,0.0
+917,Glove It Women's Mod Oval 3-Zip Carry All Gol,2017-09-03,Moving Average,0.0,0.0,0.0
+917,Glove It Women's Mod Oval 3-Zip Carry All Gol,2017-09-10,Moving Average,0.0,0.0,0.0
+917,Glove It Women's Mod Oval 3-Zip Carry All Gol,2017-09-17,Moving Average,0.0,0.0,0.0
+917,Glove It Women's Mod Oval 3-Zip Carry All Gol,2017-09-24,Moving Average,0.0,0.0,0.0
+917,Glove It Women's Mod Oval 3-Zip Carry All Gol,2017-10-01,Moving Average,0.0,0.0,0.0
+917,Glove It Women's Mod Oval 3-Zip Carry All Gol,2017-07-16,Croston,0.0,8.157808949092534,8.157808949092534
+917,Glove It Women's Mod Oval 3-Zip Carry All Gol,2017-07-23,Croston,0.0,8.157808949092534,8.157808949092534
+917,Glove It Women's Mod Oval 3-Zip Carry All Gol,2017-07-30,Croston,0.0,8.157808949092534,8.157808949092534
+917,Glove It Women's Mod Oval 3-Zip Carry All Gol,2017-08-06,Croston,0.0,8.157808949092534,8.157808949092534
+917,Glove It Women's Mod Oval 3-Zip Carry All Gol,2017-08-13,Croston,0.0,8.157808949092534,8.157808949092534
+917,Glove It Women's Mod Oval 3-Zip Carry All Gol,2017-08-20,Croston,0.0,8.157808949092534,8.157808949092534
+917,Glove It Women's Mod Oval 3-Zip Carry All Gol,2017-08-27,Croston,0.0,8.157808949092534,8.157808949092534
+917,Glove It Women's Mod Oval 3-Zip Carry All Gol,2017-09-03,Croston,0.0,8.157808949092534,8.157808949092534
+917,Glove It Women's Mod Oval 3-Zip Carry All Gol,2017-09-10,Croston,0.0,8.157808949092534,8.157808949092534
+917,Glove It Women's Mod Oval 3-Zip Carry All Gol,2017-09-17,Croston,0.0,8.157808949092534,8.157808949092534
+917,Glove It Women's Mod Oval 3-Zip Carry All Gol,2017-09-24,Croston,0.0,8.157808949092534,8.157808949092534
+917,Glove It Women's Mod Oval 3-Zip Carry All Gol,2017-10-01,Croston,0.0,8.157808949092534,8.157808949092534
+926,Glove It Imperial Golf Towel,2017-07-16,SES,0.0,2.238420972614686,2.238420972614686
+926,Glove It Imperial Golf Towel,2017-07-23,SES,0.0,2.238420972614686,2.238420972614686
+926,Glove It Imperial Golf Towel,2017-07-30,SES,0.0,2.238420972614686,2.238420972614686
+926,Glove It Imperial Golf Towel,2017-08-06,SES,0.0,2.238420972614686,2.238420972614686
+926,Glove It Imperial Golf Towel,2017-08-13,SES,0.0,2.238420972614686,2.238420972614686
+926,Glove It Imperial Golf Towel,2017-08-20,SES,0.0,2.238420972614686,2.238420972614686
+926,Glove It Imperial Golf Towel,2017-08-27,SES,0.0,2.238420972614686,2.238420972614686
+926,Glove It Imperial Golf Towel,2017-09-03,SES,0.0,2.238420972614686,2.238420972614686
+926,Glove It Imperial Golf Towel,2017-09-10,SES,0.0,2.238420972614686,2.238420972614686
+926,Glove It Imperial Golf Towel,2017-09-17,SES,0.0,2.238420972614686,2.238420972614686
+926,Glove It Imperial Golf Towel,2017-09-24,SES,0.0,2.238420972614686,2.238420972614686
+926,Glove It Imperial Golf Towel,2017-10-01,SES,0.0,2.238420972614686,2.238420972614686
+926,Glove It Imperial Golf Towel,2017-07-16,Moving Average,0.0,0.0,0.0
+926,Glove It Imperial Golf Towel,2017-07-23,Moving Average,0.0,0.0,0.0
+926,Glove It Imperial Golf Towel,2017-07-30,Moving Average,0.0,0.0,0.0
+926,Glove It Imperial Golf Towel,2017-08-06,Moving Average,0.0,0.0,0.0
+926,Glove It Imperial Golf Towel,2017-08-13,Moving Average,0.0,0.0,0.0
+926,Glove It Imperial Golf Towel,2017-08-20,Moving Average,0.0,0.0,0.0
+926,Glove It Imperial Golf Towel,2017-08-27,Moving Average,0.0,0.0,0.0
+926,Glove It Imperial Golf Towel,2017-09-03,Moving Average,0.0,0.0,0.0
+926,Glove It Imperial Golf Towel,2017-09-10,Moving Average,0.0,0.0,0.0
+926,Glove It Imperial Golf Towel,2017-09-17,Moving Average,0.0,0.0,0.0
+926,Glove It Imperial Golf Towel,2017-09-24,Moving Average,0.0,0.0,0.0
+926,Glove It Imperial Golf Towel,2017-10-01,Moving Average,0.0,0.0,0.0
+926,Glove It Imperial Golf Towel,2017-07-16,Croston,0.0,6.185943460113884,6.185943460113884
+926,Glove It Imperial Golf Towel,2017-07-23,Croston,0.0,6.185943460113884,6.185943460113884
+926,Glove It Imperial Golf Towel,2017-07-30,Croston,0.0,6.185943460113884,6.185943460113884
+926,Glove It Imperial Golf Towel,2017-08-06,Croston,0.0,6.185943460113884,6.185943460113884
+926,Glove It Imperial Golf Towel,2017-08-13,Croston,0.0,6.185943460113884,6.185943460113884
+926,Glove It Imperial Golf Towel,2017-08-20,Croston,0.0,6.185943460113884,6.185943460113884
+926,Glove It Imperial Golf Towel,2017-08-27,Croston,0.0,6.185943460113884,6.185943460113884
+926,Glove It Imperial Golf Towel,2017-09-03,Croston,0.0,6.185943460113884,6.185943460113884
+926,Glove It Imperial Golf Towel,2017-09-10,Croston,0.0,6.185943460113884,6.185943460113884
+926,Glove It Imperial Golf Towel,2017-09-17,Croston,0.0,6.185943460113884,6.185943460113884
+926,Glove It Imperial Golf Towel,2017-09-24,Croston,0.0,6.185943460113884,6.185943460113884
+926,Glove It Imperial Golf Towel,2017-10-01,Croston,0.0,6.185943460113884,6.185943460113884
+957,Diamondback Women's Serene Classic Comfort Bi,2017-07-16,SES,96.0,97.69786238862588,1.6978623886258788
+957,Diamondback Women's Serene Classic Comfort Bi,2017-07-23,SES,109.0,97.69786238862588,11.302137611374121
+957,Diamondback Women's Serene Classic Comfort Bi,2017-07-30,SES,90.0,97.69786238862588,7.697862388625879
+957,Diamondback Women's Serene Classic Comfort Bi,2017-08-06,SES,90.0,97.69786238862588,7.697862388625879
+957,Diamondback Women's Serene Classic Comfort Bi,2017-08-13,SES,89.0,97.69786238862588,8.697862388625879
+957,Diamondback Women's Serene Classic Comfort Bi,2017-08-20,SES,92.0,97.69786238862588,5.697862388625879
+957,Diamondback Women's Serene Classic Comfort Bi,2017-08-27,SES,90.0,97.69786238862588,7.697862388625879
+957,Diamondback Women's Serene Classic Comfort Bi,2017-09-03,SES,99.0,97.69786238862588,1.3021376113741212
+957,Diamondback Women's Serene Classic Comfort Bi,2017-09-10,SES,98.0,97.69786238862588,0.3021376113741212
+957,Diamondback Women's Serene Classic Comfort Bi,2017-09-17,SES,104.0,97.69786238862588,6.302137611374121
+957,Diamondback Women's Serene Classic Comfort Bi,2017-09-24,SES,97.0,97.69786238862588,0.6978623886258788
+957,Diamondback Women's Serene Classic Comfort Bi,2017-10-01,SES,79.0,97.69786238862588,18.69786238862588
+957,Diamondback Women's Serene Classic Comfort Bi,2017-07-16,Moving Average,96.0,96.75,0.75
+957,Diamondback Women's Serene Classic Comfort Bi,2017-07-23,Moving Average,109.0,96.75,12.25
+957,Diamondback Women's Serene Classic Comfort Bi,2017-07-30,Moving Average,90.0,96.75,6.75
+957,Diamondback Women's Serene Classic Comfort Bi,2017-08-06,Moving Average,90.0,96.75,6.75
+957,Diamondback Women's Serene Classic Comfort Bi,2017-08-13,Moving Average,89.0,96.75,7.75
+957,Diamondback Women's Serene Classic Comfort Bi,2017-08-20,Moving Average,92.0,96.75,4.75
+957,Diamondback Women's Serene Classic Comfort Bi,2017-08-27,Moving Average,90.0,96.75,6.75
+957,Diamondback Women's Serene Classic Comfort Bi,2017-09-03,Moving Average,99.0,96.75,2.25
+957,Diamondback Women's Serene Classic Comfort Bi,2017-09-10,Moving Average,98.0,96.75,1.25
+957,Diamondback Women's Serene Classic Comfort Bi,2017-09-17,Moving Average,104.0,96.75,7.25
+957,Diamondback Women's Serene Classic Comfort Bi,2017-09-24,Moving Average,97.0,96.75,0.25
+957,Diamondback Women's Serene Classic Comfort Bi,2017-10-01,Moving Average,79.0,96.75,17.75
+957,Diamondback Women's Serene Classic Comfort Bi,2017-07-16,Croston,96.0,98.34493363641863,2.344933636418631
+957,Diamondback Women's Serene Classic Comfort Bi,2017-07-23,Croston,109.0,98.34493363641863,10.65506636358137
+957,Diamondback Women's Serene Classic Comfort Bi,2017-07-30,Croston,90.0,98.34493363641863,8.34493363641863
+957,Diamondback Women's Serene Classic Comfort Bi,2017-08-06,Croston,90.0,98.34493363641863,8.34493363641863
+957,Diamondback Women's Serene Classic Comfort Bi,2017-08-13,Croston,89.0,98.34493363641863,9.34493363641863
+957,Diamondback Women's Serene Classic Comfort Bi,2017-08-20,Croston,92.0,98.34493363641863,6.344933636418631
+957,Diamondback Women's Serene Classic Comfort Bi,2017-08-27,Croston,90.0,98.34493363641863,8.34493363641863
+957,Diamondback Women's Serene Classic Comfort Bi,2017-09-03,Croston,99.0,98.34493363641863,0.6550663635813692
+957,Diamondback Women's Serene Classic Comfort Bi,2017-09-10,Croston,98.0,98.34493363641863,0.34493363641863084
+957,Diamondback Women's Serene Classic Comfort Bi,2017-09-17,Croston,104.0,98.34493363641863,5.655066363581369
+957,Diamondback Women's Serene Classic Comfort Bi,2017-09-24,Croston,97.0,98.34493363641863,1.3449336364186308
+957,Diamondback Women's Serene Classic Comfort Bi,2017-10-01,Croston,79.0,98.34493363641863,19.34493363641863
+977,ENO Atlas Hammock Straps,2017-07-16,SES,0.0,7.560605965733395,7.560605965733395
+977,ENO Atlas Hammock Straps,2017-07-23,SES,0.0,7.560605965733395,7.560605965733395
+977,ENO Atlas Hammock Straps,2017-07-30,SES,0.0,7.560605965733395,7.560605965733395
+977,ENO Atlas Hammock Straps,2017-08-06,SES,0.0,7.560605965733395,7.560605965733395
+977,ENO Atlas Hammock Straps,2017-08-13,SES,0.0,7.560605965733395,7.560605965733395
+977,ENO Atlas Hammock Straps,2017-08-20,SES,0.0,7.560605965733395,7.560605965733395
+977,ENO Atlas Hammock Straps,2017-08-27,SES,0.0,7.560605965733395,7.560605965733395
+977,ENO Atlas Hammock Straps,2017-09-03,SES,0.0,7.560605965733395,7.560605965733395
+977,ENO Atlas Hammock Straps,2017-09-10,SES,0.0,7.560605965733395,7.560605965733395
+977,ENO Atlas Hammock Straps,2017-09-17,SES,0.0,7.560605965733395,7.560605965733395
+977,ENO Atlas Hammock Straps,2017-09-24,SES,0.0,7.560605965733395,7.560605965733395
+977,ENO Atlas Hammock Straps,2017-10-01,SES,0.0,7.560605965733395,7.560605965733395
+977,ENO Atlas Hammock Straps,2017-07-16,Moving Average,0.0,0.0,0.0
+977,ENO Atlas Hammock Straps,2017-07-23,Moving Average,0.0,0.0,0.0
+977,ENO Atlas Hammock Straps,2017-07-30,Moving Average,0.0,0.0,0.0
+977,ENO Atlas Hammock Straps,2017-08-06,Moving Average,0.0,0.0,0.0
+977,ENO Atlas Hammock Straps,2017-08-13,Moving Average,0.0,0.0,0.0
+977,ENO Atlas Hammock Straps,2017-08-20,Moving Average,0.0,0.0,0.0
+977,ENO Atlas Hammock Straps,2017-08-27,Moving Average,0.0,0.0,0.0
+977,ENO Atlas Hammock Straps,2017-09-03,Moving Average,0.0,0.0,0.0
+977,ENO Atlas Hammock Straps,2017-09-10,Moving Average,0.0,0.0,0.0
+977,ENO Atlas Hammock Straps,2017-09-17,Moving Average,0.0,0.0,0.0
+977,ENO Atlas Hammock Straps,2017-09-24,Moving Average,0.0,0.0,0.0
+977,ENO Atlas Hammock Straps,2017-10-01,Moving Average,0.0,0.0,0.0
+977,ENO Atlas Hammock Straps,2017-07-16,Croston,0.0,9.709202632541187,9.709202632541187
+977,ENO Atlas Hammock Straps,2017-07-23,Croston,0.0,9.709202632541187,9.709202632541187
+977,ENO Atlas Hammock Straps,2017-07-30,Croston,0.0,9.709202632541187,9.709202632541187
+977,ENO Atlas Hammock Straps,2017-08-06,Croston,0.0,9.709202632541187,9.709202632541187
+977,ENO Atlas Hammock Straps,2017-08-13,Croston,0.0,9.709202632541187,9.709202632541187
+977,ENO Atlas Hammock Straps,2017-08-20,Croston,0.0,9.709202632541187,9.709202632541187
+977,ENO Atlas Hammock Straps,2017-08-27,Croston,0.0,9.709202632541187,9.709202632541187
+977,ENO Atlas Hammock Straps,2017-09-03,Croston,0.0,9.709202632541187,9.709202632541187
+977,ENO Atlas Hammock Straps,2017-09-10,Croston,0.0,9.709202632541187,9.709202632541187
+977,ENO Atlas Hammock Straps,2017-09-17,Croston,0.0,9.709202632541187,9.709202632541187
+977,ENO Atlas Hammock Straps,2017-09-24,Croston,0.0,9.709202632541187,9.709202632541187
+977,ENO Atlas Hammock Straps,2017-10-01,Croston,0.0,9.709202632541187,9.709202632541187
+1004,Field & Stream Sportsman 16 Gun Fire Safe,2017-07-16,SES,108.0,119.81818145697385,11.818181456973846
+1004,Field & Stream Sportsman 16 Gun Fire Safe,2017-07-23,SES,119.0,119.81818145697385,0.8181814569738464
+1004,Field & Stream Sportsman 16 Gun Fire Safe,2017-07-30,SES,129.0,119.81818145697385,9.181818543026154
+1004,Field & Stream Sportsman 16 Gun Fire Safe,2017-08-06,SES,111.0,119.81818145697385,8.818181456973846
+1004,Field & Stream Sportsman 16 Gun Fire Safe,2017-08-13,SES,130.0,119.81818145697385,10.181818543026154
+1004,Field & Stream Sportsman 16 Gun Fire Safe,2017-08-20,SES,128.0,119.81818145697385,8.181818543026154
+1004,Field & Stream Sportsman 16 Gun Fire Safe,2017-08-27,SES,142.0,119.81818145697385,22.181818543026154
+1004,Field & Stream Sportsman 16 Gun Fire Safe,2017-09-03,SES,104.0,119.81818145697385,15.818181456973846
+1004,Field & Stream Sportsman 16 Gun Fire Safe,2017-09-10,SES,114.0,119.81818145697385,5.818181456973846
+1004,Field & Stream Sportsman 16 Gun Fire Safe,2017-09-17,SES,143.0,119.81818145697385,23.181818543026154
+1004,Field & Stream Sportsman 16 Gun Fire Safe,2017-09-24,SES,140.0,119.81818145697385,20.181818543026154
+1004,Field & Stream Sportsman 16 Gun Fire Safe,2017-10-01,SES,124.0,119.81818145697385,4.181818543026154
+1004,Field & Stream Sportsman 16 Gun Fire Safe,2017-07-16,Moving Average,108.0,129.25,21.25
+1004,Field & Stream Sportsman 16 Gun Fire Safe,2017-07-23,Moving Average,119.0,129.25,10.25
+1004,Field & Stream Sportsman 16 Gun Fire Safe,2017-07-30,Moving Average,129.0,129.25,0.25
+1004,Field & Stream Sportsman 16 Gun Fire Safe,2017-08-06,Moving Average,111.0,129.25,18.25
+1004,Field & Stream Sportsman 16 Gun Fire Safe,2017-08-13,Moving Average,130.0,129.25,0.75
+1004,Field & Stream Sportsman 16 Gun Fire Safe,2017-08-20,Moving Average,128.0,129.25,1.25
+1004,Field & Stream Sportsman 16 Gun Fire Safe,2017-08-27,Moving Average,142.0,129.25,12.75
+1004,Field & Stream Sportsman 16 Gun Fire Safe,2017-09-03,Moving Average,104.0,129.25,25.25
+1004,Field & Stream Sportsman 16 Gun Fire Safe,2017-09-10,Moving Average,114.0,129.25,15.25
+1004,Field & Stream Sportsman 16 Gun Fire Safe,2017-09-17,Moving Average,143.0,129.25,13.75
+1004,Field & Stream Sportsman 16 Gun Fire Safe,2017-09-24,Moving Average,140.0,129.25,10.75
+1004,Field & Stream Sportsman 16 Gun Fire Safe,2017-10-01,Moving Average,124.0,129.25,5.25
+1004,Field & Stream Sportsman 16 Gun Fire Safe,2017-07-16,Croston,108.0,121.84693461855753,13.846934618557526
+1004,Field & Stream Sportsman 16 Gun Fire Safe,2017-07-23,Croston,119.0,121.84693461855753,2.846934618557526
+1004,Field & Stream Sportsman 16 Gun Fire Safe,2017-07-30,Croston,129.0,121.84693461855753,7.153065381442474
+1004,Field & Stream Sportsman 16 Gun Fire Safe,2017-08-06,Croston,111.0,121.84693461855753,10.846934618557526
+1004,Field & Stream Sportsman 16 Gun Fire Safe,2017-08-13,Croston,130.0,121.84693461855753,8.153065381442474
+1004,Field & Stream Sportsman 16 Gun Fire Safe,2017-08-20,Croston,128.0,121.84693461855753,6.153065381442474
+1004,Field & Stream Sportsman 16 Gun Fire Safe,2017-08-27,Croston,142.0,121.84693461855753,20.153065381442474
+1004,Field & Stream Sportsman 16 Gun Fire Safe,2017-09-03,Croston,104.0,121.84693461855753,17.846934618557526
+1004,Field & Stream Sportsman 16 Gun Fire Safe,2017-09-10,Croston,114.0,121.84693461855753,7.846934618557526
+1004,Field & Stream Sportsman 16 Gun Fire Safe,2017-09-17,Croston,143.0,121.84693461855753,21.153065381442474
+1004,Field & Stream Sportsman 16 Gun Fire Safe,2017-09-24,Croston,140.0,121.84693461855753,18.153065381442474
+1004,Field & Stream Sportsman 16 Gun Fire Safe,2017-10-01,Croston,124.0,121.84693461855753,2.153065381442474
+1014,O'Brien Men's Neoprene Life Vest,2017-07-16,SES,409.0,403.2272717773732,5.772728222626824
+1014,O'Brien Men's Neoprene Life Vest,2017-07-23,SES,381.0,403.2272717773732,22.227271777373176
+1014,O'Brien Men's Neoprene Life Vest,2017-07-30,SES,364.0,403.2272717773732,39.227271777373176
+1014,O'Brien Men's Neoprene Life Vest,2017-08-06,SES,383.0,403.2272717773732,20.227271777373176
+1014,O'Brien Men's Neoprene Life Vest,2017-08-13,SES,378.0,403.2272717773732,25.227271777373176
+1014,O'Brien Men's Neoprene Life Vest,2017-08-20,SES,356.0,403.2272717773732,47.227271777373176
+1014,O'Brien Men's Neoprene Life Vest,2017-08-27,SES,393.0,403.2272717773732,10.227271777373176
+1014,O'Brien Men's Neoprene Life Vest,2017-09-03,SES,448.0,403.2272717773732,44.772728222626824
+1014,O'Brien Men's Neoprene Life Vest,2017-09-10,SES,301.0,403.2272717773732,102.22727177737318
+1014,O'Brien Men's Neoprene Life Vest,2017-09-17,SES,362.0,403.2272717773732,41.227271777373176
+1014,O'Brien Men's Neoprene Life Vest,2017-09-24,SES,407.0,403.2272717773732,3.7727282226268244
+1014,O'Brien Men's Neoprene Life Vest,2017-10-01,SES,327.0,403.2272717773732,76.22727177737318
+1014,O'Brien Men's Neoprene Life Vest,2017-07-16,Moving Average,409.0,368.75,40.25
+1014,O'Brien Men's Neoprene Life Vest,2017-07-23,Moving Average,381.0,368.75,12.25
+1014,O'Brien Men's Neoprene Life Vest,2017-07-30,Moving Average,364.0,368.75,4.75
+1014,O'Brien Men's Neoprene Life Vest,2017-08-06,Moving Average,383.0,368.75,14.25
+1014,O'Brien Men's Neoprene Life Vest,2017-08-13,Moving Average,378.0,368.75,9.25
+1014,O'Brien Men's Neoprene Life Vest,2017-08-20,Moving Average,356.0,368.75,12.75
+1014,O'Brien Men's Neoprene Life Vest,2017-08-27,Moving Average,393.0,368.75,24.25
+1014,O'Brien Men's Neoprene Life Vest,2017-09-03,Moving Average,448.0,368.75,79.25
+1014,O'Brien Men's Neoprene Life Vest,2017-09-10,Moving Average,301.0,368.75,67.75
+1014,O'Brien Men's Neoprene Life Vest,2017-09-17,Moving Average,362.0,368.75,6.75
+1014,O'Brien Men's Neoprene Life Vest,2017-09-24,Moving Average,407.0,368.75,38.25
+1014,O'Brien Men's Neoprene Life Vest,2017-10-01,Moving Average,327.0,368.75,41.75
+1014,O'Brien Men's Neoprene Life Vest,2017-07-16,Croston,409.0,395.089495516701,13.910504483299007
+1014,O'Brien Men's Neoprene Life Vest,2017-07-23,Croston,381.0,395.089495516701,14.089495516700993
+1014,O'Brien Men's Neoprene Life Vest,2017-07-30,Croston,364.0,395.089495516701,31.089495516700993
+1014,O'Brien Men's Neoprene Life Vest,2017-08-06,Croston,383.0,395.089495516701,12.089495516700993
+1014,O'Brien Men's Neoprene Life Vest,2017-08-13,Croston,378.0,395.089495516701,17.089495516700993
+1014,O'Brien Men's Neoprene Life Vest,2017-08-20,Croston,356.0,395.089495516701,39.08949551670099
+1014,O'Brien Men's Neoprene Life Vest,2017-08-27,Croston,393.0,395.089495516701,2.0894955167009925
+1014,O'Brien Men's Neoprene Life Vest,2017-09-03,Croston,448.0,395.089495516701,52.91050448329901
+1014,O'Brien Men's Neoprene Life Vest,2017-09-10,Croston,301.0,395.089495516701,94.08949551670099
+1014,O'Brien Men's Neoprene Life Vest,2017-09-17,Croston,362.0,395.089495516701,33.08949551670099
+1014,O'Brien Men's Neoprene Life Vest,2017-09-24,Croston,407.0,395.089495516701,11.910504483299007
+1014,O'Brien Men's Neoprene Life Vest,2017-10-01,Croston,327.0,395.089495516701,68.08949551670099
+1073,Pelican Sunstream 100 Kayak,2017-07-16,SES,110.0,107.40909049169187,2.5909095083081297
+1073,Pelican Sunstream 100 Kayak,2017-07-23,SES,112.0,107.40909049169187,4.59090950830813
+1073,Pelican Sunstream 100 Kayak,2017-07-30,SES,74.0,107.40909049169187,33.40909049169187
+1073,Pelican Sunstream 100 Kayak,2017-08-06,SES,118.0,107.40909049169187,10.59090950830813
+1073,Pelican Sunstream 100 Kayak,2017-08-13,SES,124.0,107.40909049169187,16.59090950830813
+1073,Pelican Sunstream 100 Kayak,2017-08-20,SES,109.0,107.40909049169187,1.5909095083081297
+1073,Pelican Sunstream 100 Kayak,2017-08-27,SES,125.0,107.40909049169187,17.59090950830813
+1073,Pelican Sunstream 100 Kayak,2017-09-03,SES,96.0,107.40909049169187,11.40909049169187
+1073,Pelican Sunstream 100 Kayak,2017-09-10,SES,125.0,107.40909049169187,17.59090950830813
+1073,Pelican Sunstream 100 Kayak,2017-09-17,SES,101.0,107.40909049169187,6.40909049169187
+1073,Pelican Sunstream 100 Kayak,2017-09-24,SES,104.0,107.40909049169187,3.4090904916918703
+1073,Pelican Sunstream 100 Kayak,2017-10-01,SES,99.0,107.40909049169187,8.40909049169187
+1073,Pelican Sunstream 100 Kayak,2017-07-16,Moving Average,110.0,110.75,0.75
+1073,Pelican Sunstream 100 Kayak,2017-07-23,Moving Average,112.0,110.75,1.25
+1073,Pelican Sunstream 100 Kayak,2017-07-30,Moving Average,74.0,110.75,36.75
+1073,Pelican Sunstream 100 Kayak,2017-08-06,Moving Average,118.0,110.75,7.25
+1073,Pelican Sunstream 100 Kayak,2017-08-13,Moving Average,124.0,110.75,13.25
+1073,Pelican Sunstream 100 Kayak,2017-08-20,Moving Average,109.0,110.75,1.75
+1073,Pelican Sunstream 100 Kayak,2017-08-27,Moving Average,125.0,110.75,14.25
+1073,Pelican Sunstream 100 Kayak,2017-09-03,Moving Average,96.0,110.75,14.75
+1073,Pelican Sunstream 100 Kayak,2017-09-10,Moving Average,125.0,110.75,14.25
+1073,Pelican Sunstream 100 Kayak,2017-09-17,Moving Average,101.0,110.75,9.75
+1073,Pelican Sunstream 100 Kayak,2017-09-24,Moving Average,104.0,110.75,6.75
+1073,Pelican Sunstream 100 Kayak,2017-10-01,Moving Average,99.0,110.75,11.75
+1073,Pelican Sunstream 100 Kayak,2017-07-16,Croston,110.0,110.88936364560425,0.8893636456042486
+1073,Pelican Sunstream 100 Kayak,2017-07-23,Croston,112.0,110.88936364560425,1.1106363543957514
+1073,Pelican Sunstream 100 Kayak,2017-07-30,Croston,74.0,110.88936364560425,36.88936364560425
+1073,Pelican Sunstream 100 Kayak,2017-08-06,Croston,118.0,110.88936364560425,7.110636354395751
+1073,Pelican Sunstream 100 Kayak,2017-08-13,Croston,124.0,110.88936364560425,13.110636354395751
+1073,Pelican Sunstream 100 Kayak,2017-08-20,Croston,109.0,110.88936364560425,1.8893636456042486
+1073,Pelican Sunstream 100 Kayak,2017-08-27,Croston,125.0,110.88936364560425,14.110636354395751
+1073,Pelican Sunstream 100 Kayak,2017-09-03,Croston,96.0,110.88936364560425,14.889363645604249
+1073,Pelican Sunstream 100 Kayak,2017-09-10,Croston,125.0,110.88936364560425,14.110636354395751
+1073,Pelican Sunstream 100 Kayak,2017-09-17,Croston,101.0,110.88936364560425,9.889363645604249
+1073,Pelican Sunstream 100 Kayak,2017-09-24,Croston,104.0,110.88936364560425,6.889363645604249
+1073,Pelican Sunstream 100 Kayak,2017-10-01,Croston,99.0,110.88936364560425,11.889363645604249
