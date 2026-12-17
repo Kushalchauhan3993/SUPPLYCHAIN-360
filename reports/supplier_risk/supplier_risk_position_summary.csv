@@ -1,0 +1,4 @@
+supplier_position,supplier_count,average_risk_score,average_revenue_dependency,total_assigned_products
+High Risk - Low Dependency,3,46.94,3.5,22
+Low Risk - High Dependency,5,31.09,15.63,40
+Low Risk - Low Dependency,7,30.28,1.62,38
