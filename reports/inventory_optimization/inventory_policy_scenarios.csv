@@ -1,0 +1,28 @@
+product_card_id,product_name,ABC_Class,demand_pattern,lead_time_weeks,average_weekly_demand,weekly_demand_std,service_level,safety_stock,reorder_point,EOQ_units,annual_demand,unit_price,annual_holding_cost_per_unit
+191,Nike Men's Free 5.0+ Running Shoe,A,Smooth,1,254.28,30.51,0.95,50.18,304.46,258,13222.444444444443,99.99,20.0
+191,Nike Men's Free 5.0+ Running Shoe,A,Smooth,2,254.28,30.51,0.95,70.96,579.52,258,13222.444444444443,99.99,20.0
+191,Nike Men's Free 5.0+ Running Shoe,A,Smooth,4,254.28,30.51,0.95,100.36,1117.47,258,13222.444444444443,99.99,20.0
+365,Perfect Fitness Perfect Rip Deck,A,Smooth,1,510.96,44.98,0.95,73.99,584.95,471,26569.833333333332,59.99,12.0
+365,Perfect Fitness Perfect Rip Deck,A,Smooth,2,510.96,44.98,0.95,104.64,1126.56,471,26569.833333333332,59.99,12.0
+365,Perfect Fitness Perfect Rip Deck,A,Smooth,4,510.96,44.98,0.95,147.98,2191.82,471,26569.833333333332,59.99,12.0
+403,Nike Men's CJ Elite 2 TD Football Cleat,B,Smooth,1,154.26,16.13,0.95,26.53,180.8,176,8021.722222222222,129.99,26.0
+403,Nike Men's CJ Elite 2 TD Football Cleat,B,Smooth,2,154.26,16.13,0.95,37.52,346.05,176,8021.722222222222,129.99,26.0
+403,Nike Men's CJ Elite 2 TD Football Cleat,B,Smooth,4,154.26,16.13,0.95,53.06,670.12,176,8021.722222222222,129.99,26.0
+502,Nike Men's Dri-FIT Victory Golf Polo,A,Smooth,1,436.65,45.08,0.95,74.16,510.81,477,22705.944444444445,50.0,10.0
+502,Nike Men's Dri-FIT Victory Golf Polo,A,Smooth,2,436.65,45.08,0.95,104.87,978.18,477,22705.944444444445,50.0,10.0
+502,Nike Men's Dri-FIT Victory Golf Polo,A,Smooth,4,436.65,45.08,0.95,148.31,1894.92,477,22705.944444444445,50.0,10.0
+627,Under Armour Girls' Toddler Spine Surge Runni,B,Smooth,1,220.21,28.1,0.95,46.23,266.43,379,11450.833333333334,39.99,8.0
+627,Under Armour Girls' Toddler Spine Surge Runni,B,Smooth,2,220.21,28.1,0.95,65.37,505.79,379,11450.833333333334,39.99,8.0
+627,Under Armour Girls' Toddler Spine Surge Runni,B,Smooth,4,220.21,28.1,0.95,92.45,973.29,379,11450.833333333334,39.99,8.0
+957,Diamondback Women's Serene Classic Comfort Bi,A,Smooth,1,95.24,9.11,0.95,14.98,110.21,91,4952.277777777778,299.98,60.0
+957,Diamondback Women's Serene Classic Comfort Bi,A,Smooth,2,95.24,9.11,0.95,21.18,211.65,91,4952.277777777778,299.98,60.0
+957,Diamondback Women's Serene Classic Comfort Bi,A,Smooth,4,95.24,9.11,0.95,29.96,410.9,91,4952.277777777778,299.98,60.0
+1004,Field & Stream Sportsman 16 Gun Fire Safe,A,Smooth,1,120.19,12.57,0.95,20.68,140.88,89,6250.111111111111,399.98,80.0
+1004,Field & Stream Sportsman 16 Gun Fire Safe,A,Smooth,2,120.19,12.57,0.95,29.25,269.64,89,6250.111111111111,399.98,80.0
+1004,Field & Stream Sportsman 16 Gun Fire Safe,A,Smooth,4,120.19,12.57,0.95,41.36,522.14,89,6250.111111111111,399.98,80.0
+1014,O'Brien Men's Neoprene Life Vest,B,Smooth,1,400.94,43.77,0.95,72.0,472.93,457,20848.75,49.98,10.0
+1014,O'Brien Men's Neoprene Life Vest,B,Smooth,2,400.94,43.77,0.95,101.82,903.69,457,20848.75,49.98,10.0
+1014,O'Brien Men's Neoprene Life Vest,B,Smooth,4,400.94,43.77,0.95,143.99,1747.74,457,20848.75,49.98,10.0
+1073,Pelican Sunstream 100 Kayak,A,Smooth,1,107.47,11.56,0.95,19.02,126.48,119,5588.194444444444,199.99,40.0
+1073,Pelican Sunstream 100 Kayak,A,Smooth,2,107.47,11.56,0.95,26.9,241.83,119,5588.194444444444,199.99,40.0
+1073,Pelican Sunstream 100 Kayak,A,Smooth,4,107.47,11.56,0.95,38.04,467.9,119,5588.194444444444,199.99,40.0
