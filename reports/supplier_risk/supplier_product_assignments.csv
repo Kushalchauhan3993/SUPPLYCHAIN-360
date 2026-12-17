@@ -1,0 +1,101 @@
+product_card_id,product_name,category_name,total_revenue,total_units,supplier_id,supplier_name,region,contracted_lead_time_days,simulated_reliability,simulated_capacity,simulation_flag
+19,Nike Men's Fingertrap Max Training Shoe,Soccer,7999.3598656,64,SUP-008,Supplier 08,Asia,11,98.3,43341,True
+24,Elevation Training Mask 2.0,Soccer,18477.6899717,231,SUP-005,Supplier 05,Europe,17,90.16,46976,True
+35,adidas Brazuca 2014 Official Match Ball,Baseball & Softball,10399.3503575,65,SUP-004,Supplier 04,Europe,27,94.86,97076,True
+37,adidas Kids' F5 Messi FG Soccer Cleat,Baseball & Softball,27327.19054016,781,SUP-009,Supplier 09,North America,29,96.43,16870,True
+44,adidas Men's F10 Messi TRX FG Soccer Cleat,Baseball & Softball,56330.61164488,939,SUP-011,Supplier 11,Asia,22,79.67,81611,True
+58,Diamondback Boys' Insight 24 Performance Hybr,Basketball,8699.709715800002,29,SUP-015,Supplier 15,Asia,17,91.39,71783,True
+60,SOLE E25 Elliptical,Basketball,1999.9799804,2,SUP-007,Supplier 07,North America,15,83.51,91499,True
+61,Diamondback Girls' Clarity 24 Hybrid Bike 201,Basketball,8399.7197256,28,SUP-003,Supplier 03,Asia,10,76.53,42998,True
+78,Nike Kids' Grade School KD VI Basketball Shoe,Lacrosse,18598.1399916,186,SUP-013,Supplier 13,Asia,26,76.05,51665,True
+93,Under Armour Men's Tech II T-Shirt,Lacrosse,20866.649801890002,835,SUP-010,Supplier 10,North America,25,93.68,52260,True
+116,Nike Men's Comfort 2 Slide,Tennis & Racquet,44585.09062432,991,SUP-011,Supplier 11,Asia,22,79.67,81611,True
+127,Stiga Master Series ST3100 Competition Indoor,Hockey,8909.7297354,27,SUP-002,Supplier 02,South America,19,88.31,77029,True
+134,Nike Women's Legend V-Neck T-Shirt,Hockey,20025.0,801,SUP-005,Supplier 05,Europe,17,90.16,46976,True
+135,Nike Dri-FIT Crew Sock 6 Pack,Hockey,19426.0,883,SUP-012,Supplier 12,South America,16,86.2,27052,True
+172,Nike Women's Tempo Shorts,Cardio Equipment,27210.0,907,SUP-013,Supplier 13,Asia,26,76.05,51665,True
+191,Nike Men's Free 5.0+ Running Shoe,Cardio Equipment,3661233.83664472,36616,SUP-007,Supplier 07,North America,15,83.51,91499,True
+203,GoPro HERO3+ Black Edition Camera,Strength Training,12799.6796864,32,SUP-013,Supplier 13,Asia,26,76.05,51665,True
+208,SOLE E35 Elliptical,Strength Training,11999.93994,6,SUP-013,Supplier 13,Asia,26,76.05,51665,True
+216,Yakima DoubleDown Ace Hitch Mount 4-Bike Rack,Strength Training,12096.0,64,SUP-006,Supplier 06,South America,19,93.19,39324,True
+226,Bowflex SelectTech 1090 Dumbbells,Fitness Accessories,4199.9299314,7,SUP-014,Supplier 14,South America,20,78.7,21693,True
+235,Under Armour Hustle Storm Medium Duffle Bag,Fitness Accessories,29601.54064158,846,SUP-005,Supplier 05,Europe,17,90.16,46976,True
+249,Under Armour Women's Micro G Skulpt Running S,Boxing & MMA,46559.591034339996,847,SUP-004,Supplier 04,Europe,27,94.86,97076,True
+251,Brooks Women's Ghost 6 Running Shoe,Boxing & MMA,19077.88003532,212,SUP-011,Supplier 11,Asia,22,79.67,81611,True
+258,Nike Women's Free 5.0 TR FIT PRT 4 Training S,Boxing & MMA,19567.940017240002,206,SUP-010,Supplier 10,North America,25,93.68,52260,True
+273,Under Armour Kids' Mercenary Slide,Electronics,22252.04978358,795,SUP-003,Supplier 03,Asia,10,76.53,42998,True
+276,Under Armour Women's Ignite Slide,Electronics,29398.80977828,919,SUP-013,Supplier 13,Asia,26,76.05,51665,True
+278,Under Armour Men's Compression EV SL Slide,Electronics,36576.87057466,813,SUP-003,Supplier 03,Asia,10,76.53,42998,True
+282,Under Armour Women's Ignite PIP VI Slide,Electronics,27127.519792220002,848,SUP-013,Supplier 13,Asia,26,76.05,51665,True
+295,Fitbit The One Wireless Activity & Sleep Trac,Kids' Golf Clubs,18690.64982615,187,SUP-001,Supplier 01,North America,25,80.45,93028,True
+303,Garmin Forerunner 910XT GPS Watch,Kids' Golf Clubs,13999.649657,35,SUP-012,Supplier 12,South America,16,86.2,27052,True
+305,Mio ALPHA Heart Rate Monitor/Sport Watch,Kids' Golf Clubs,13333.0,67,SUP-012,Supplier 12,South America,16,86.2,27052,True
+306,Polar FT4 Heart Rate Monitor,Kids' Golf Clubs,17638.04005408,196,SUP-012,Supplier 12,South America,16,86.2,27052,True
+311,Polar Loop Activity Tracker,Kids' Golf Clubs,5937.2998326,54,SUP-010,Supplier 10,North America,25,93.68,52260,True
+359,Nike Men's Free TR 5.0 TB Training Shoe,As Seen on  TV!,20597.93996418,206,SUP-008,Supplier 08,Asia,11,98.3,43341,True
+364,Total Gym 1400,Cleats,10799.639647200001,36,SUP-011,Supplier 11,Asia,22,79.67,81611,True
+365,Perfect Fitness Perfect Rip Deck,Cleats,4413944.3433251,73578,SUP-005,Supplier 05,Europe,17,90.16,46976,True
+403,Nike Men's CJ Elite 2 TD Football Cleat,Men's Footwear,2887597.982177,22214,SUP-012,Supplier 12,South America,16,86.2,27052,True
+502,Nike Men's Dri-FIT Victory Golf Polo,Women's Apparel,3143900.0,62878,SUP-009,Supplier 09,North America,29,96.43,16870,True
+564,Nike Men's Deutschland Weltmeister Winners Bl,Girls' Apparel,27210.0,907,SUP-007,Supplier 07,North America,15,83.51,91499,True
+565,adidas Youth Germany Black/Red Away Match Soc,Girls' Apparel,67830.0,969,SUP-008,Supplier 08,Asia,11,98.3,43341,True
+567,adidas Men's Germany Black Crest Away Tee,Girls' Apparel,21475.0,859,SUP-009,Supplier 09,North America,29,96.43,16870,True
+572,TYR Boys' Team Digi Jammer,Girls' Apparel,35191.2006334,880,SUP-001,Supplier 01,North America,25,80.45,93028,True
+607,Garmin Approach S3 Golf GPS Watch,Trade-In,19249.2304235,77,SUP-003,Supplier 03,Asia,10,76.53,42998,True
+625,Nike Men's Kobe IX Elite Low Basketball Shoe,Shop By Sport,12599.3703465,63,SUP-004,Supplier 04,Europe,27,94.86,97076,True
+627,Under Armour Girls' Toddler Spine Surge Runni,Shop By Sport,1268082.9210892,31710,SUP-002,Supplier 02,South America,19,88.31,77029,True
+642,Columbia Men's PFG Anchor Tough T-Shirt,Shop By Sport,27840.0,928,SUP-007,Supplier 07,North America,15,83.51,91499,True
+646,Merrell Women's Grassbow Sport Hiking Shoe,Men's Golf Clubs,20697.92999222,207,SUP-011,Supplier 11,Asia,22,79.67,81611,True
+647,Merrell Women's Siren Mid Waterproof Hiking B,Men's Golf Clubs,9449.300385,70,SUP-010,Supplier 10,North America,25,93.68,52260,True
+652,Merrell Women's Grassbow Sport Waterproof Hik,Men's Golf Clubs,7539.420319,58,SUP-008,Supplier 08,Asia,11,98.3,43341,True
+666,Merrell Men's All Out Flash Trail Running Sho,Men's Golf Clubs,9349.149821500001,85,SUP-013,Supplier 13,Asia,26,76.05,51665,True
+671,Cleveland Golf Collegiate My Custom Wedge 588,Women's Golf Clubs,13649.3503575,65,SUP-009,Supplier 09,North America,29,96.43,16870,True
+677,TaylorMade White Smoke IN-12 Putter,Women's Golf Clubs,19298.06989294,193,SUP-002,Supplier 02,South America,19,88.31,77029,True
+691,MDGolf Pittsburgh Penguins Putter,Women's Golf Clubs,11598.549881160001,145,SUP-012,Supplier 12,South America,16,86.2,27052,True
+703,Top Flite Women's 2014 XL Hybrid,Golf Apparel,17731.12981181,887,SUP-009,Supplier 09,North America,29,96.43,16870,True
+705,Cleveland Golf Women's 588 RTX CB Satin Chrom,Golf Apparel,8399.299853,70,SUP-010,Supplier 10,North America,25,93.68,52260,True
+715,TaylorMade Women's RBZ SL Rescue,Golf Apparel,8839.320373999999,68,SUP-009,Supplier 09,North America,29,96.43,16870,True
+724,LIJA Women's Mid-Length Panel Golf Shorts,Golf Shoes,22700.0,227,SUP-009,Supplier 09,North America,29,96.43,16870,True
+725,LIJA Women's Button Golf Dress,Golf Shoes,8208.0,76,SUP-002,Supplier 02,South America,19,88.31,77029,True
+728,LIJA Women's Eyelet Sleeveless Golf Polo,Golf Shoes,61490.0,946,SUP-009,Supplier 09,North America,29,96.43,16870,True
+730,LIJA Women's Argyle Golf Polo,Golf Shoes,15600.0,195,SUP-012,Supplier 12,South America,16,86.2,27052,True
+743,Ogio Race Golf Shoes,Golf Bags & Carts,10369.3903355,61,SUP-005,Supplier 05,Europe,17,90.16,46976,True
+768,Titleist Club Glove Travel Cover,Golf Gloves,10199.6596668,34,SUP-010,Supplier 10,North America,25,93.68,52260,True
+771,Clicgear Rovic Cooler Bag,Golf Gloves,34671.33045858,867,SUP-001,Supplier 01,North America,25,80.45,93028,True
+773,Titleist Small Wheeled Travel Cover,Golf Gloves,13499.460297,54,SUP-006,Supplier 06,South America,19,93.19,39324,True
+775,Clicgear 8.0 Shoe Brush,Golf Gloves,8871.119937156,888,SUP-007,Supplier 07,North America,15,83.51,91499,True
+777,Bag Boy M330 Push Cart,Golf Gloves,16637.919929480002,208,SUP-015,Supplier 15,Asia,17,91.39,71783,True
+778,Bag Boy Beverage Holder,Golf Gloves,21116.549776390002,845,SUP-004,Supplier 04,Europe,27,94.86,97076,True
+786,TaylorMade 2014 Purelite Stand Bag,Golf Gloves,11699.3503575,65,SUP-005,Supplier 05,Europe,17,90.16,46976,True
+792,Hirzl Men's Hybrid Golf Glove,Golf Balls,12951.35980753,864,SUP-007,Supplier 07,North America,15,83.51,91499,True
+793,Hirzl Women's Hybrid Golf Glove,Golf Balls,13311.11981353,888,SUP-015,Supplier 15,Asia,17,91.39,71783,True
+797,Hirzl Women's Soffft Flex Golf Glove,Golf Balls,15993.10980566,889,SUP-013,Supplier 13,Asia,26,76.05,51665,True
+804,Glove It Women's Imperial Golf Glove,Golf Balls,18810.58979375,941,SUP-001,Supplier 01,North America,25,80.45,93028,True
+810,Glove It Women's Mod Oval Golf Glove,Golf Balls,16031.97982176,802,SUP-004,Supplier 04,Europe,27,94.86,97076,True
+818,Titleist Pro V1x Golf Balls,Electronics,41415.37052844,863,SUP-013,Supplier 13,Asia,26,76.05,51665,True
+821,Titleist Pro V1 High Numbers Personalized Gol,Electronics,44243.491382600005,851,SUP-001,Supplier 01,North America,25,80.45,93028,True
+822,Titleist Pro V1x High Numbers Golf Balls,Electronics,38392.00052236,800,SUP-013,Supplier 13,Asia,26,76.05,51665,True
+823,Titleist Pro V1x High Numbers Personalized Go,Electronics,47206.92146286,908,SUP-005,Supplier 05,Europe,17,90.16,46976,True
+825,Bridgestone e6 Straight Distance NFL Tennesse,Electronics,25751.94975595,805,SUP-014,Supplier 14,South America,20,78.7,21693,True
+828,Bridgestone e6 Straight Distance NFL San Dieg,Electronics,28982.93982142,906,SUP-005,Supplier 05,Europe,17,90.16,46976,True
+835,Bridgestone e6 Straight Distance NFL Carolina,Electronics,29686.71978552,928,SUP-007,Supplier 07,North America,15,83.51,91499,True
+845,Garmin Approach S4 Golf GPS Watch,Kids' Golf Clubs,10799.639647200001,36,SUP-010,Supplier 10,North America,25,93.68,52260,True
+858,GolfBuddy VT3 GPS Watch,Kids' Golf Clubs,11799.4103245,59,SUP-002,Supplier 02,South America,19,88.31,77029,True
+860,Bushnell Pro X7 Jolt Slope Rangefinder,Kids' Golf Clubs,2399.9599608,4,SUP-009,Supplier 09,North America,29,96.43,16870,True
+885,Team Golf St. Louis Cardinals Putter Grip,Accessories,23940.41977515,958,SUP-008,Supplier 08,Asia,11,98.3,43341,True
+886,Team Golf San Francisco Giants Putter Grip,Accessories,21766.2898108,871,SUP-012,Supplier 12,South America,16,86.2,27052,True
+893,Team Golf Pittsburgh Steelers Putter Grip,Accessories,22166.12984186,887,SUP-015,Supplier 15,Asia,17,91.39,71783,True
+897,Team Golf New England Patriots Putter Grip,Accessories,20566.76981798,823,SUP-010,Supplier 10,North America,25,93.68,52260,True
+905,Team Golf Texas Longhorns Putter Grip,Accessories,22366.049832380002,895,SUP-007,Supplier 07,North America,15,83.51,91499,True
+906,Team Golf Tennessee Volunteers Putter Grip,Accessories,22865.849746840002,915,SUP-007,Supplier 07,North America,15,83.51,91499,True
+917,Glove It Women's Mod Oval 3-Zip Carry All Gol,Trade-In,20450.69974701,930,SUP-007,Supplier 07,North America,15,83.51,91499,True
+924,Glove It Urban Brick Golf Towel,Trade-In,14151.14979326,885,SUP-013,Supplier 13,Asia,26,76.05,51665,True
+926,Glove It Imperial Golf Towel,Trade-In,14870.69978864,930,SUP-005,Supplier 05,Europe,17,90.16,46976,True
+957,Diamondback Women's Serene Classic Comfort Bi,Camping & Hiking,4113925.870854,13714,SUP-003,Supplier 03,Asia,10,76.53,42998,True
+977,ENO Atlas Hammock Straps,Hunting & Shooting,29930.019742160002,998,SUP-006,Supplier 06,South America,19,93.19,39324,True
+981,The North Face Women's Recon Backpack,Hunting & Shooting,17919.0,181,SUP-001,Supplier 01,North America,25,80.45,93028,True
+982,insta-bed Neverflat Air Mattress,Hunting & Shooting,8999.40033,60,SUP-002,Supplier 02,South America,19,88.31,77029,True
+1004,Field & Stream Sportsman 16 Gun Fire Safe,Fishing,6922854.0303879995,17308,SUP-002,Supplier 02,South America,19,88.31,77029,True
+1014,O'Brien Men's Neoprene Life Vest,Indoor/Outdoor Games,2885595.27353292,57735,SUP-012,Supplier 12,South America,16,86.2,27052,True
+1059,Pelican Maverick 100X Kayak,Water Sports,13999.599608,40,SUP-011,Supplier 11,Asia,22,79.67,81611,True
+1073,Pelican Sunstream 100 Kayak,Water Sports,3094845.3351125,15475,SUP-011,Supplier 11,Asia,22,79.67,81611,True
