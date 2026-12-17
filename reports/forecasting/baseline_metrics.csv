@@ -1,0 +1,4 @@
+,MAE,RMSE,WAPE_Percent
+moving_average_7d,27.63,35.01,7.8
+naive,36.53,47.14,10.32
+seasonal_naive_7d,39.62,49.39,11.19
